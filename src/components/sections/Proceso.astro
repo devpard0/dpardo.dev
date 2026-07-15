@@ -1,0 +1,86 @@
+---
+import { processPhases, timelineNodes, riskReversals, engagementModels } from '../../data/process.ts';
+import Icon from '../shared/Icon.astro';
+---
+
+<section id="proceso" aria-label="Cómo trabajamos" class="section">
+  <div class="container-content">
+    <p class="eyebrow" data-animate>CÓMO TRABAJAMOS</p>
+    <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+      Cuatro semanas. Cuatro sprints. Cero caja negra.
+    </h2>
+    <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+      La primera semana no pagas. Si al cerrar el sprint 1 no te convence cómo vamos, nos vamos y te quedas con el wireframe y la propuesta. Así de simple.
+    </p>
+
+    {/* 4A — Método Tracción */}
+    <div style="margin-top: 4rem;">
+      <h3 class="h3-card" data-animate>Método Tracción</h3>
+      <p class="body-lg text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+        No es Agile, no es Scrum, no es Waterfall. Es lo que funciona con PyMEs mexicanas: cuatro sprints de una semana, cada uno con algo tangible en tus manos, cada uno con tu aprobación antes de avanzar.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" style="margin-top: 2rem;">
+        {processPhases.map((phase, i) => (
+          <div data-animate data-delay={String(i + 1)}>
+            <p class="mono-phase">{phase.number}</p>
+            <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">{phase.name}</p>
+            <p class="body-text" style="margin-top: 0.25rem;">{phase.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    {/* 4B — Timeline */}
+    <div style="margin-top: 4rem;" data-animate>
+      <div class="timeline-wrap flex flex-col lg:flex-row items-start gap-6 lg:gap-0">
+        <div class="timeline-line hidden lg:block"></div>
+        {timelineNodes.map(node => (
+          <div class="timeline-item">
+            <div class="timeline-node">{node.label}</div>
+            <p class="font-medium text-sm" style="color: var(--color-ink); margin-top: 0.75rem;">{node.title}</p>
+            <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">{node.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    {/* 4C — Risk reversal */}
+    <div class="risk-reversal-box" data-animate style="margin-top: 4rem;">
+      <h3 class="h3-card" style="font-size: 1.5rem;">Lo que firma un equipo que confía en lo que entrega.</h3>
+      <ul class="space-y-3" style="margin-top: 1.5rem;">
+        {riskReversals.map(item => (
+          <li class="flex items-start gap-3">
+            <Icon name="check" size={16} class="" />
+            <span class="body-text" style="color: var(--color-ink);">{item}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    {/* 4D — Modelos de engagement */}
+    <div style="margin-top: 4rem;">
+      <h3 class="h3-card" data-animate>No todo proyecto cabe en un paquete.</h3>
+      <p class="body-text" data-animate data-delay="1" style="margin-top: 0.5rem;">Estos son los otros modos de trabajar.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" style="margin-top: 2rem;">
+        {engagementModels.map((model, i) => (
+          <div class="card card-hover p-6" data-animate data-delay={String(i + 1)}>
+            <p class="h3-card" style="font-size: 1.25rem;">{model.name}</p>
+            <p class="body-text" style="margin-top: 0.5rem;">{model.description}</p>
+            <p class="mono-sm" style="color: var(--color-accent); margin-top: 0.75rem;">{model.bestFor}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4" style="margin-top: 2.5rem;">
+      <a href="/contrato" class="btn-tertiary" data-animate>
+        <span>Ver contrato tipo</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href="/metodo" class="btn-tertiary" data-animate data-delay="1">
+        <span>Ver el Método Tracción completo</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>

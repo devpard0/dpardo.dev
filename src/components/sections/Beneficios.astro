@@ -1,0 +1,39 @@
+---
+import { benefits } from '../../data/benefits.ts';
+import Icon from '../shared/Icon.astro';
+---
+
+<section id="beneficios" aria-label="Beneficios" class="section">
+  <div class="container-content">
+    <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+      <p class="eyebrow" data-animate>QUÉ TE DAMOS</p>
+      <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+        Lo que una PyME como la tuya necesita. Nada más.
+      </h2>
+      <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
+        Sin paquetes inflados, sin retainer eterno, sin "transformación digital". Cosas que puedes medir en tu cobranza, no en slides de una presentación.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" style="margin-top: 3rem;">
+      {benefits.map((b, i) => (
+        <div class="card-benefit" data-animate data-delay={String(Math.min(i + 1, 6))}>
+          <Icon name={b.iconName} size={32} class="benefit-icon" />
+          <h3 class="h3-card" style="font-size: 1.375rem; margin-top: 1rem;">{b.title}</h3>
+          <p class="body-text" style="margin-top: 0.5rem;">{b.description}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-6" style="margin-top: 2.5rem;">
+      <a href="#proceso" class="btn-tertiary" data-animate>
+        <span>Ver cómo lo hacemos</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href="#cta" class="btn-tertiary" data-animate data-delay="1">
+        <span>Calcular mi precio</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,83 @@
+---
+import { site } from '../../data/site.ts';
+import { waLink } from '../../data/site.ts';
+
+const footerColumns = [
+  {
+    title: 'Productos',
+    links: [
+      { label: 'Tienda online', href: '#servicios' },
+      { label: 'Sitio corporativo', href: '#servicios' },
+      { label: 'App de reservaciones', href: '#servicios' },
+      { label: 'A medida', href: '#servicios' },
+    ],
+  },
+  {
+    title: 'Empresa',
+    links: [
+      { label: 'Manifiesto', href: '/manifiesto' },
+      { label: 'Método Tracción', href: '/metodo' },
+      { label: 'Casos', href: '#portafolio' },
+      { label: 'Empleo', href: '/empleo' },
+    ],
+  },
+  {
+    title: 'Recursos',
+    links: [
+      { label: 'Calculadora', href: '#cta' },
+      { label: 'Blog PyME', href: '/blog' },
+      { label: 'Plantillas gratis', href: '/plantillas' },
+      { label: 'Cómo deducir tu web en tu ISR', href: '/como-deducir-tu-web' },
+    ],
+  },
+  {
+    title: 'Contacto',
+    links: [
+      { label: 'WhatsApp', href: waLink('Hola, quiero más información.'), external: true },
+      { label: site.phone, href: `tel:${site.phoneTel}` },
+      { label: site.email, href: `mailto:${site.email}` },
+      { label: `Oficina: ${site.city}`, href: '#' },
+    ],
+  },
+];
+---
+
+<footer class="border-t" style="border-color: rgba(15, 15, 14, 0.10);">
+  <div class="container-content" style="padding-block: 4rem;">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      {footerColumns.map(col => (
+        <div>
+          <h2 class="text-sm font-medium mb-4" style="color: var(--color-ink);">{col.title}</h2>
+          <ul class="space-y-2">
+            {col.links.map(link => (
+              <li>
+                <a
+                  href={link.href}
+                  target={link.external ? '_blank' : undefined}
+                  rel={link.external ? 'noopener' : undefined}
+                  class="text-sm"
+                  style="color: rgba(15,15,14,0.70);"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <div style="margin-top: 3rem;">
+      <p class="h3-card" style="font-size: 1.5rem;">Hecho en México, para PyMEs mexicanas.</p>
+    </div>
+    <div class="mono-sm" style="margin-top: 1.5rem; color: rgba(15,15,14,0.50); font-family: var(--font-mono); font-size: 0.8125rem;">
+      <p>RFC: {site.rfc} · CFDI 4.0 · SAT registro {site.satRegistro} · PAC partner: {site.pacPartner}</p>
+    </div>
+    <div style="margin-top: 1rem;">
+      <p class="text-sm" style="color: rgba(15,15,14,0.50);">
+        <a href="/privacidad" style="color: rgba(15,15,14,0.50);">Aviso de privacidad</a> ·
+        <a href="/terminos" style="color: rgba(15,15,14,0.50);">Términos</a> ·
+        <a href="/contrato" style="color: rgba(15,15,14,0.50);">Contrato tipo</a>
+      </p>
+    </div>
+  </div>
+</footer>

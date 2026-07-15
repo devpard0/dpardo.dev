@@ -1,0 +1,54 @@
+---
+import { faqBlocks } from '../../data/faq.ts';
+import { waLink } from '../../data/site.ts';
+import Icon from '../shared/Icon.astro';
+
+let faqId = 0;
+---
+
+<section id="faq" aria-label="Preguntas frecuentes" class="section">
+  <div class="container-content">
+    <div class="flex flex-col items-center text-center">
+      <p class="eyebrow" data-animate>DUDAS REALES</p>
+      <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+        Lo que te estás preguntando ahora mismo.
+      </h2>
+    </div>
+
+    <div class="text-narrow" style="margin-inline: auto; margin-top: 3rem;">
+      {faqBlocks.map((block, blockIndex) => (
+        <div data-faq-block data-animate data-delay={String(blockIndex)} style="margin-top: 2.5rem;">
+          <p class="tech-category-label" style="margin-bottom: 0.5rem;">{block.category}</p>
+          {block.items.map((item) => {
+            const id = `faq-${++faqId}`;
+            return (
+              <div class="accordion-item">
+                <button class="accordion-trigger" aria-expanded="false" aria-controls={id}>
+                  <span>{item.question}</span>
+                  <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                    <line x1="8" y1="3" x2="8" y2="13" />
+                    <line x1="3" y1="8" x2="13" y2="8" />
+                  </svg>
+                </button>
+                <div class="accordion-content" id={id} role="region">
+                  <div class="accordion-content-inner">{item.answer}</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-6" data-animate style="margin-top: 2.5rem;">
+      <a href={waLink('Hola, tengo una duda:')} target="_blank" rel="noopener" class="btn-tertiary">
+        <span>¿Tu duda no está aquí? Escríbenos por WhatsApp</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href="/contrato" class="btn-tertiary">
+        <span>Ver contrato tipo</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>

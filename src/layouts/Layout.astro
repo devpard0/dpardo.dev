@@ -1,0 +1,97 @@
+---
+import '../styles/global.css';
+import { site } from '../data/site.ts';
+import { faqJsonLd } from '../data/faq.ts';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = `Agencia de desarrollo web para PyMEs en México | ${site.name}`,
+  description = 'Sitios web y apps para PyMEs mexicanas. Precios en MXN, CFDI incluido, primera semana sin costo. Escríbenos por WhatsApp.',
+} = Astro.props;
+
+const organizationJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: site.name,
+  url: site.url,
+  description: 'Agencia de desarrollo web para PyMEs en México.',
+  areaServed: 'MX',
+  knowsLanguage: 'es-MX',
+};
+
+const localBusinessJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: site.name,
+  image: site.ogImage,
+  url: site.url,
+  telephone: site.phoneTel,
+  priceRange: '$$',
+  address: {
+    '@type': 'PostalAddress',
+    addressCountry: 'MX',
+    addressLocality: site.city,
+    addressRegion: 'CDMX',
+  },
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: site.googleRating,
+    reviewCount: site.googleReviews,
+    bestRating: '5',
+  },
+};
+
+const faqPageJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqJsonLd,
+};
+---
+
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content={site.name} />
+  <meta name="theme-color" content="#FAFAF7" />
+  <link rel="canonical" href={site.url} />
+
+  <meta property="og:title" content="Tu PyME en internet, sin pelear con el SAT ni con tu agencia." />
+  <meta property="og:description" content="Tienda online, sitio corporativo o app. Desde $18,000 MXN, lista en 4 semanas, con CFDI y soporte en español." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={site.url} />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content={site.name} />
+  <meta property="og:image" content={site.ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tu PyME en internet, sin pelear con el SAT ni con tu agencia." />
+  <meta name="twitter:description" content="Tienda online, sitio corporativo o app. Desde $18,000 MXN, lista en 4 semanas, con CFDI y soporte en español." />
+  <meta name="twitter:image" content={site.ogImage} />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Inter:wght@400..500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(organizationJsonLd)} />
+  <script type="application/ld+json" set:html={JSON.stringify(localBusinessJsonLd)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqPageJsonLd)} />
+</head>
+<body>
+  <slot />
+
+  <script>
+    import '../scripts/main.ts';
+  </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+---
+import { comparisonRows } from '../../data/process.ts';
+import { site } from '../../data/site.ts';
+import Icon from '../shared/Icon.astro';
+---
+
+<section id="comparativa" aria-label="Comparativa" class="section">
+  <div class="container-content">
+    <p class="eyebrow" data-animate>POR QUÉ NO SOMOS LA AGENCIA TÍPICA</p>
+    <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+      Lo que te han hecho otras agencias (y lo que haremos distinto).
+    </h2>
+    <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+      No decimos nombres. Decimos prácticas. Si alguna te suena, ya sabes por qué estás leyendo esto.
+    </p>
+
+    <div data-animate data-delay="3" style="margin-top: 3rem; border: 1px solid rgba(15,15,14,0.10); border-radius: 12px; overflow: hidden;">
+      <div class="comparison-header">
+        <div class="comparison-header-cell" style="color: rgba(15,15,14,0.50);">AGENCIA TÍPICA</div>
+        <div class="comparison-header-cell" style="color: var(--color-accent); background-color: rgba(14,94,74,0.04);">NOSOTROS</div>
+      </div>
+      {comparisonRows.map((row, i) => (
+        <div class="comparison-row" style={i === comparisonRows.length - 1 ? 'border-bottom: none;' : ''}>
+          <div class="comparison-cell comparison-cell-typical">
+            <Icon name="cross" size={16} class="" />
+            <span>{row.typical}</span>
+          </div>
+          <div class="comparison-cell comparison-cell-us">
+            <Icon name="check" size={16} class="" />
+            <span>{row.us}</span>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-animate style="margin-top: 2rem;">
+      <p class="mono-base flex items-center gap-2" style="color: rgba(15,15,14,0.70);">
+        <Icon name="star" size={16} class="" />
+        <span>{site.googleRating} en Google · {site.googleReviews} reseñas de dueños reales</span>
+      </p>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6" style="margin-top: 2rem;">
+      <a href="#proceso" class="btn-tertiary" data-animate>
+        <span>Ver cómo trabajamos</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href="#servicios" class="btn-tertiary" data-animate data-delay="1">
+        <span>Ver precios</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>

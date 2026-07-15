@@ -1,0 +1,60 @@
+---
+import { techCategories, techIntegrations } from '../../data/tech.ts';
+import { waLink } from '../../data/site.ts';
+import Icon from '../shared/Icon.astro';
+---
+
+<section id="tecnologias" aria-label="Tecnologías e integraciones" class="section">
+  <div class="container-content">
+    <p class="eyebrow" data-animate>CON QUÉ TRABAJAMOS</p>
+    <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+      Stack moderno. Integraciones mexicanas. Cero magia.
+    </h2>
+    <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+      Las herramientas que usa un equipo serio, más las que tu PyME mexicana necesita y que ninguna agencia estadounidense te va a integrar: CFDI, WhatsApp Business, Mercado Pago y un PAC autorizado por el SAT.
+    </p>
+
+    {/* Nivel A — Stack base */}
+    <div class="grid grid-cols-2 lg:grid-cols-3 gap-6" style="margin-top: 3rem;">
+      {techCategories.map((cat, i) => (
+        <div data-animate data-delay={String(Math.min(i + 1, 6))}>
+          <p class="tech-category-label">{cat.label}</p>
+          <div class="flex flex-wrap gap-x-4 gap-y-2" style="margin-top: 0.75rem;">
+            {cat.items.map(item => <span class="tech-name">{item}</span>)}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    {/* Nivel B — Integraciones PyME-MX */}
+    <div style="margin-top: 4rem;">
+      <p class="tech-category-label" data-animate>INTEGRACIONES PYME-MX</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" style="margin-top: 1.5rem;">
+        {techIntegrations.map((tech, i) => (
+          <div class="card card-hover p-6" data-animate data-delay={String(i + 1)}>
+            <Icon name={tech.iconName} size={32} class="" />
+            <p class="h3-card" style="font-size: 1.125rem; margin-top: 1rem;">{tech.title}</p>
+            <p class="body-text" style="margin-top: 0.5rem;">{tech.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <div class="text-center" data-animate style="margin-top: 2.5rem;">
+      <p class="mono-base" style="color: rgba(15,15,14,0.70);">
+        Y si tu stack no está aquí, lo integramos. Lo hemos hecho con sistemas de inventario propietarios, ERPs viejos y CRMs raros.
+      </p>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4" style="margin-top: 2rem;">
+      <a href="#portafolio" class="btn-tertiary" data-animate>
+        <span>Ver casos que usan este stack</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href={waLink('Hola, quiero hablar con un dev sobre mi proyecto.')} target="_blank" rel="noopener" class="btn-tertiary" data-animate data-delay="1">
+        <span>Hablar con un dev sobre tu proyecto</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>

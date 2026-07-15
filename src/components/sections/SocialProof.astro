@@ -1,0 +1,43 @@
+---
+import { cases } from '../../data/cases.ts';
+import { site } from '../../data/site.ts';
+import Icon from '../shared/Icon.astro';
+---
+
+<section id="social-proof" aria-label="PyMEs que ya están en internet" class="section">
+  <div class="container-content">
+    <p class="eyebrow" data-animate>PYMES QUE YA ESTÁN EN INTERNET</p>
+    <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+      Nada de logos corporativos. Esto es con quién trabajamos.
+    </h2>
+    <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+      Tiendas, despachos, restaurantes, talleres. Dueños reales con un negocio que ver, no slides en una presentación.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" style="margin-top: 3rem;">
+      {cases.map((c, i) => (
+        <article class="card card-hover" data-animate data-delay={String(Math.min(i + 1, 6))}>
+          <div class="card-photo"><div class="card-photo-inner">{c.ownerInitials}</div></div>
+          <div style="padding: 1rem;">
+            <span class="badge-vertical" style="float: right;">{c.vertical.toUpperCase()}</span>
+            <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">{c.owner}</p>
+            <p class="text-sm" style="color: rgba(15,15,14,0.70);">{c.business}</p>
+            <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">{c.location}</p>
+            <p class="mono-base metric-green" style="margin-top: 0.75rem;">{c.metric}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-animate style="margin-top: 3rem;">
+      <p class="mono-base flex items-center gap-2" style="color: rgba(15,15,14,0.70);">
+        <Icon name="star" size={16} class="" />
+        <span>{site.googleRating} en Google · {site.googleReviews} reseñas de dueños reales</span>
+      </p>
+      <a href="#portafolio" class="btn-tertiary">
+        <span>Ver todos los casos</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>

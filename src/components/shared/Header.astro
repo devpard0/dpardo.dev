@@ -1,0 +1,27 @@
+---
+import { navLinks, site, waLink } from '../../data/site.ts';
+import WhatsAppButton from './WhatsAppButton.astro';
+---
+
+<header class="sticky-header" id="header">
+  <div class="container-content">
+    <div class="flex items-center justify-between" style="height: 4.5rem;">
+      <a href="/" aria-label="dpardo.dev — inicio" class="flex items-center gap-2">
+        <span class="font-display text-xl" style="color: var(--color-ink); letter-spacing: -0.01em;">dpardo.dev</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6" aria-label="Navegación principal">
+        {navLinks.map(link => (
+          <a href={link.href} class="text-sm font-medium" style="color: var(--color-ink);">{link.label}</a>
+        ))}
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#servicios" class="hidden sm:inline text-sm font-medium" style="color: var(--color-ink);">Ver precios</a>
+        <WhatsAppButton
+          label="WhatsApp"
+          message="Hola, vi su sitio y quiero platicar de mi PyME."
+          class=""
+        />
+      </div>
+    </div>
+  </div>
+</header>

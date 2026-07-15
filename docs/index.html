@@ -1,0 +1,2186 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agencia de desarrollo web para PyMEs en México | dpardo.dev</title>
+  <meta name="description" content="Sitios web y apps para PyMEs mexicanas. Precios en MXN, CFDI incluido, primera semana sin costo. Escríbenos por WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="dpardo.dev">
+  <meta name="theme-color" content="#FAFAF7">
+  <link rel="canonical" href="https://dpardo.dev">
+
+  <meta property="og:title" content="Tu PyME en internet, sin pelear con el SAT ni con tu agencia.">
+  <meta property="og:description" content="Tienda online, sitio corporativo o app. Desde $18,000 MXN, lista en 4 semanas, con CFDI y soporte en español.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dpardo.dev">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="dpardo.dev">
+  <meta property="og:image" content="https://dpardo.dev/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tu PyME en internet, sin pelear con el SAT ni con tu agencia.">
+  <meta name="twitter:description" content="Tienda online, sitio corporativo o app. Desde $18,000 MXN, lista en 4 semanas, con CFDI y soporte en español.">
+  <meta name="twitter:image" content="https://dpardo.dev/og-image.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Inter:wght@400..500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --color-bg: #FAFAF7;
+      --color-bg-elevated: #FFFFFF;
+      --color-ink: #0F0F0E;
+      --color-accent: #0E5E4A;
+      --color-accent-hover: #0A4A3A;
+      --color-accent-bright: #1A8F6F;
+      --color-secondary: #C9633A;
+      --color-whatsapp: #25D366;
+      --color-whatsapp-hover: #1FAE55;
+      --color-dark: #0E0E10;
+      --color-dark-2: #141416;
+      --color-on-dark: #FAFAF7;
+      --color-google-yellow: #FFC107;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Inter", system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", "Courier New", monospace;
+    }
+
+    /* ===== Base ===== */
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      background-color: var(--color-bg);
+      color: var(--color-ink);
+      font-family: var(--font-body);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 400;
+    }
+    a {
+      color: var(--color-accent);
+      text-decoration: none;
+    }
+    ::selection {
+      background-color: rgba(14, 94, 74, 0.20);
+      color: var(--color-ink);
+    }
+    :focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+    section {
+      scroll-margin-top: 5rem;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===== Layout ===== */
+    .section {
+      padding-block: clamp(4rem, 8vw, 6rem);
+    }
+    .section-hero {
+      padding-block: clamp(5rem, 10vw, 10rem);
+    }
+    .section-cta {
+      padding-block: clamp(6rem, 10vw, 10rem);
+      background: linear-gradient(180deg, var(--color-dark) 0%, var(--color-dark-2) 100%);
+      color: var(--color-on-dark);
+      border-top: 2px solid var(--color-accent-bright);
+    }
+    .container-content {
+      width: 100%;
+      max-width: 80rem;
+      margin-inline: auto;
+      padding-inline: 1.5rem;
+    }
+    @media (min-width: 768px) {
+      .container-content { padding-inline: 2.5rem; }
+    }
+    @media (min-width: 1024px) {
+      .container-content { padding-inline: 5rem; }
+    }
+    .text-narrow {
+      max-width: 42.5rem;
+    }
+    .text-block {
+      max-width: 30rem;
+    }
+
+    /* ===== Typography ===== */
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.8125rem;
+      color: var(--color-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      line-height: 1.4;
+    }
+    .h1-hero {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2.75rem, 1rem + 5vw, 5rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--color-ink);
+    }
+    .h2-section {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2rem, 1rem + 3.5vw, 3.5rem);
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      color: var(--color-ink);
+    }
+    .h3-card {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(1.375rem, 1rem + 1vw, 1.875rem);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: var(--color-ink);
+    }
+    .subhead {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: clamp(1.0625rem, 1rem + 0.5vw, 1.25rem);
+      line-height: 1.5;
+      color: rgba(15, 15, 14, 0.70);
+    }
+    .body-text {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: rgba(15, 15, 14, 0.70);
+    }
+    .body-lg {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.125rem);
+      line-height: 1.55;
+      color: rgba(15, 15, 14, 0.70);
+    }
+    .mono-sm {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.75rem;
+      line-height: 1.4;
+      letter-spacing: 0.02em;
+    }
+    .mono-base {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.8125rem;
+      line-height: 1.4;
+      letter-spacing: 0.02em;
+    }
+    .mono-lg {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: clamp(1rem, 1rem + 0.5vw, 1.125rem);
+      line-height: 1.3;
+      letter-spacing: 0.02em;
+    }
+    .mono-xl {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: clamp(2rem, 1rem + 2.5vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .mono-phase {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: clamp(2.5rem, 1rem + 4vw, 4rem);
+      line-height: 1.1;
+      color: var(--color-accent);
+    }
+    .metric-green {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      color: var(--color-accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ===== Buttons ===== */
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.625rem;
+      height: 3.5rem;
+      padding-inline: 1.75rem;
+      background-color: var(--color-whatsapp);
+      color: var(--color-ink);
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-whatsapp:hover {
+      background-color: var(--color-whatsapp-hover);
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.30);
+    }
+    .btn-whatsapp svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      flex-shrink: 0;
+    }
+    @media (max-width: 640px) {
+      .btn-whatsapp { height: 3rem; padding-inline: 1.25rem; font-size: 0.875rem; }
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.625rem;
+      height: 3.5rem;
+      padding-inline: 1.75rem;
+      background-color: transparent;
+      color: var(--color-ink);
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      border-radius: 999px;
+      border: 1px solid var(--color-ink);
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-secondary:hover {
+      background-color: rgba(15, 15, 14, 0.04);
+      border-color: var(--color-accent);
+    }
+    @media (max-width: 640px) {
+      .btn-secondary { height: 3rem; padding-inline: 1.25rem; font-size: 0.875rem; }
+    }
+
+    .btn-tertiary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: color 150ms ease;
+    }
+    .btn-tertiary:hover {
+      color: var(--color-accent-hover);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .btn-tertiary .arrow {
+      transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-tertiary:hover .arrow {
+      transform: translateX(4px);
+    }
+
+    .btn-on-dark {
+      border-color: rgba(250, 250, 247, 0.40);
+      color: var(--color-on-dark);
+    }
+    .btn-on-dark:hover {
+      background-color: rgba(250, 250, 247, 0.08);
+      border-color: rgba(250, 250, 247, 0.80);
+    }
+
+    /* ===== Cards ===== */
+    .card {
+      border: 1px solid rgba(15, 15, 14, 0.10);
+      border-radius: 12px;
+      background-color: transparent;
+      transition: border-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-hover:hover {
+      border-color: var(--color-accent);
+      background-color: var(--color-bg-elevated);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(15, 15, 14, 0.08);
+    }
+    .card-product:hover {
+      border-color: var(--color-accent);
+      background-color: var(--color-bg-elevated);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(15, 15, 14, 0.10);
+    }
+    .card-product:hover .mono-xl {
+      color: var(--color-accent);
+    }
+    .card-benefit {
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: background-color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-benefit:hover {
+      background-color: rgba(14, 94, 74, 0.04);
+    }
+    .card-benefit:hover .benefit-icon {
+      color: var(--color-accent);
+    }
+    .benefit-icon {
+      color: var(--color-ink);
+      transition: color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-photo {
+      overflow: hidden;
+      border-radius: 12px 12px 0 0;
+      aspect-ratio: 1 / 1;
+    }
+    .card-photo-inner {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(201, 99, 58, 0.10);
+      border-bottom: 1px solid rgba(15, 15, 14, 0.06);
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 2rem;
+      color: rgba(15, 15, 14, 0.30);
+      transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-hover:hover .card-photo-inner {
+      transform: scale(1.03);
+    }
+    .card-photo-lg {
+      aspect-ratio: 16 / 10;
+    }
+
+    /* ===== Badge ===== */
+    .badge-vertical {
+      display: inline-block;
+      background-color: rgba(201, 99, 58, 0.10);
+      color: var(--color-ink);
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.6875rem;
+      letter-spacing: 0.04em;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    /* ===== Filter pills ===== */
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--color-bg);
+      color: var(--color-ink);
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.8125rem;
+      letter-spacing: 0.02em;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--color-ink);
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: background-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .filter-pill:hover {
+      background-color: rgba(14, 94, 74, 0.08);
+      border-color: var(--color-accent);
+    }
+    .filter-pill.active {
+      background-color: var(--color-accent);
+      color: var(--color-on-dark);
+      border-color: var(--color-accent);
+    }
+
+    /* ===== Accordion ===== */
+    .accordion-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.25rem 0;
+      background: none;
+      border: none;
+      border-bottom: 1px solid rgba(15, 15, 14, 0.06);
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 1.0625rem;
+      color: var(--color-ink);
+      transition: background-color 200ms ease;
+    }
+    .accordion-trigger:hover {
+      background-color: rgba(15, 15, 14, 0.02);
+    }
+    .accordion-trigger[aria-expanded="true"] {
+      border-bottom-color: var(--color-accent);
+    }
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 300ms cubic-bezier(0.65, 0, 0.35, 1);
+    }
+    .accordion-content-inner {
+      padding: 1rem 0 1.5rem;
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      color: rgba(15, 15, 14, 0.70);
+    }
+    .accordion-icon {
+      flex-shrink: 0;
+      width: 1rem;
+      height: 1rem;
+      color: rgba(15, 15, 14, 0.60);
+      transition: transform 200ms cubic-bezier(0.65, 0, 0.35, 1),
+                  color 200ms ease;
+    }
+    .accordion-trigger:hover .accordion-icon {
+      color: var(--color-accent);
+    }
+    .accordion-trigger[aria-expanded="true"] .accordion-icon {
+      transform: rotate(45deg);
+      color: var(--color-accent);
+    }
+
+    /* ===== Risk reversal box ===== */
+    .risk-reversal-box {
+      border: 2px solid var(--color-accent);
+      background-color: rgba(14, 94, 74, 0.04);
+      border-radius: 12px;
+      padding: 2rem;
+    }
+
+    /* ===== Timeline ===== */
+    .timeline-wrap {
+      position: relative;
+    }
+    .timeline-line {
+      position: absolute;
+      top: 1.5rem;
+      left: 0;
+      right: 0;
+      height: 1.5px;
+      background-color: var(--color-accent);
+      opacity: 0.30;
+    }
+    .timeline-node {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--color-accent);
+      background-color: var(--color-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.875rem;
+      color: var(--color-accent);
+      position: relative;
+      z-index: 1;
+      flex-shrink: 0;
+      transition: background-color 200ms ease, color 200ms ease;
+    }
+    .timeline-item:hover .timeline-node {
+      background-color: var(--color-accent);
+      color: var(--color-on-dark);
+    }
+    .timeline-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding-inline: 0.5rem;
+    }
+    @media (max-width: 1023px) {
+      .timeline-line { display: none; }
+      .timeline-wrap { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+      .timeline-item { flex-direction: row; align-items: flex-start; text-align: left; gap: 1rem; }
+    }
+
+    /* ===== Mono bar (hero micro-promesas) ===== */
+    .mono-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.8125rem;
+      letter-spacing: 0.04em;
+      color: var(--color-ink);
+      text-transform: uppercase;
+      padding: 1rem 0;
+      border-top: 1px solid rgba(15, 15, 14, 0.12);
+      border-bottom: 1px solid rgba(15, 15, 14, 0.12);
+    }
+    .mono-bar-sep {
+      color: rgba(15, 15, 14, 0.30);
+    }
+    @media (max-width: 640px) {
+      .mono-bar {
+        flex-direction: column;
+        gap: 0.5rem;
+        font-size: 0.75rem;
+      }
+      .mono-bar-sep { display: none; }
+    }
+
+    /* ===== Tech logos ===== */
+    .tech-logo {
+      filter: grayscale(100%);
+      opacity: 0.70;
+      transition: filter 200ms ease, opacity 200ms ease;
+    }
+    .tech-logo:hover {
+      filter: grayscale(0%);
+      opacity: 1;
+    }
+    .tech-name {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.875rem;
+      color: rgba(15, 15, 14, 0.70);
+      transition: color 200ms ease;
+      cursor: default;
+    }
+    .tech-name:hover {
+      color: var(--color-accent);
+    }
+    .tech-category-label {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: rgba(15, 15, 14, 0.50);
+    }
+
+    /* ===== Comparison table ===== */
+    .comparison-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px solid rgba(15, 15, 14, 0.06);
+      transition: background-color 200ms ease;
+    }
+    .comparison-row:hover {
+      background-color: rgba(15, 15, 14, 0.02);
+    }
+    .comparison-cell {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .comparison-cell-typical {
+      color: rgba(15, 15, 14, 0.50);
+    }
+    .comparison-cell-us {
+      color: var(--color-ink);
+      background-color: rgba(14, 94, 74, 0.04);
+      font-weight: 500;
+    }
+    .comparison-row:hover .comparison-cell-us {
+      background-color: rgba(14, 94, 74, 0.08);
+    }
+    .comparison-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 2px solid rgba(15, 15, 14, 0.10);
+    }
+    .comparison-header-cell {
+      padding: 1rem 1.5rem;
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.8125rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    @media (max-width: 640px) {
+      .comparison-cell { padding: 1rem; font-size: 0.875rem; }
+      .comparison-header-cell { padding: 0.75rem 1rem; font-size: 0.75rem; }
+    }
+
+    /* ===== Floating WhatsApp ===== */
+    .floating-wa {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 400ms cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .floating-wa.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .floating-wa-circle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 999px;
+      background-color: var(--color-whatsapp);
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.40);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 200ms ease;
+    }
+    .floating-wa-circle:hover {
+      background-color: var(--color-whatsapp-hover);
+    }
+    .floating-wa-circle svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      color: var(--color-ink);
+    }
+    .floating-wa-badge {
+      display: none;
+      background-color: var(--color-bg-elevated);
+      border: 1px solid rgba(15, 15, 14, 0.10);
+      border-radius: 999px;
+      padding: 0.5rem 1rem;
+      font-family: var(--font-mono);
+      font-weight: 500;
+      font-size: 0.8125rem;
+      color: var(--color-ink);
+      white-space: nowrap;
+      box-shadow: 0 2px 12px rgba(15, 15, 14, 0.08);
+    }
+    .floating-wa:hover .floating-wa-badge,
+    .floating-wa:focus-within .floating-wa-badge {
+      display: block;
+    }
+    @media (max-width: 640px) {
+      .floating-wa { bottom: 1rem; right: 1rem; }
+      .floating-wa-circle { width: 3rem; height: 3rem; }
+      .floating-wa-badge { display: none !important; }
+    }
+
+    /* ===== Sticky header ===== */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      transition: background-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+                  backdrop-filter 200ms ease;
+      border-bottom: 1px solid transparent;
+    }
+    .sticky-header.scrolled {
+      background-color: rgba(250, 250, 247, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom-color: rgba(15, 15, 14, 0.10);
+    }
+
+    /* ===== Animations ===== */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    [data-animate].in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    [data-delay="1"] { transition-delay: 80ms; }
+    [data-delay="2"] { transition-delay: 160ms; }
+    [data-delay="3"] { transition-delay: 240ms; }
+    [data-delay="4"] { transition-delay: 320ms; }
+    [data-delay="5"] { transition-delay: 400ms; }
+    [data-delay="6"] { transition-delay: 480ms; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      [data-animate] {
+        opacity: 1;
+        transform: none;
+        transition: opacity 200ms ease;
+      }
+      [data-delay] { transition-delay: 0ms; }
+      .floating-wa {
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "dpardo.dev",
+    "url": "https://dpardo.dev",
+    "description": "Agencia de desarrollo web para PyMEs en México.",
+    "areaServed": "MX",
+    "knowsLanguage": "es-MX"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "dpardo.dev",
+    "image": "https://dpardo.dev/og-image.png",
+    "url": "https://dpardo.dev",
+    "telephone": "+52 55 1234 5678",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "MX",
+      "addressLocality": "Ciudad de México",
+      "addressRegion": "CDMX"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "87",
+      "bestRating": "5"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Puedo deducir el sitio en mi ISR?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Emitimos CFDI 4.0 a nombre de tu negocio o persona física con actividad empresarial. Lo presentas en tu declaración anual como gasto deducible. Si tu contador tiene dudas, lo platicamos con él."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo pagar a meses sin intereses?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, con tarjeta de crédito a 3, 6 o 12 MSI. También aceptamos transferencia SPEI y depósito en banca. El precio es el mismo en todos los casos: no te cobramos extra por MSI."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿El precio incluye IVA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Todos los precios publicados son finales con IVA incluido. Lo que ves es lo que pagas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué pasa si no entregan en el plazo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Te devolvemos el 20 % del valor del proyecto. Está en el contrato, no es una promesa de marketing. El plazo se cuenta desde el kickoff, no desde el primer contacto."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Por qué publican precios si otras agencias no?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Porque tu tiempo vale. Saber si puedes pagar antes de hablar con un vendedor es respeto. Las agencias que esconden precios lo hacen para subirte el ticket en la llamada. Nosotros no."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Y si me roban el código?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No puede pasar. Te entregamos el código fuente al final del proyecto, en un repositorio a tu nombre. Si mañana dejamos de existir, tu sitio sigue funcionando y otro equipo puede tomarlo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo sé que no van a desaparecer tras el pago?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Contrato mes a mes para mantenimiento, sin anualidad. Si no respondemos, cancelas. No tenemos incentivo a desaparecer: nuestro negocio depende de que sigas con nosotros por gusto, no por obligación."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Me entregan el código fuente?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, siempre. En un repo de GitHub o GitLab a tu nombre, con documentación y un README que explica cómo levantar el proyecto. No es un favor, es parte del entrega."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Hay contrato mes a mes o anualidad?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mes a mes para mantenimiento (Plan Cuidado y Plan Crecer). Proyecto cerrado se paga por hitos: 30 % al inicio, 40 % al diseño aprobado, 30 % al lanzamiento. Cero anualidades."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Mi web va a facturar CFDI automáticamente?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, si contratas ese módulo. Tu tienda emite CFDI por cada venta al cliente final y lo manda al SAT sin que tú toques el portal. Tú solo descargas tu reporte mensual para tu contador."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo recibir pedidos por WhatsApp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Integramos WhatsApp Business para que los clientes te escriban y el sistema tome el pedido, lo guarde y te lo mande. Si no puedes responder en el momento, un asistente con IA responde por ti con tu tarifa y tus tiempos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Necesito saber de tecnología para administrarla?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Te damos una capacitación de 1 hora y un panel simple. Si sabes usar WhatsApp, sabes usar tu sitio. Para cambios mayores, está el Plan Cuidado."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="sticky-header" id="header">
+    <div class="container-content">
+      <div class="flex items-center justify-between" style="height: 4.5rem;">
+        <a href="#" aria-label="dpardo.dev — inicio" class="flex items-center gap-2">
+          <span class="font-display text-xl" style="color: var(--color-ink); letter-spacing: -0.01em;">dpardo.dev</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6" aria-label="Navegación principal">
+          <a href="#servicios" class="text-sm font-medium" style="color: var(--color-ink);">Servicios</a>
+          <a href="#proceso" class="text-sm font-medium" style="color: var(--color-ink);">Proceso</a>
+          <a href="#portafolio" class="text-sm font-medium" style="color: var(--color-ink);">Portafolio</a>
+          <a href="#servicios" class="text-sm font-medium" style="color: var(--color-ink);">Precios</a>
+          <a href="#faq" class="text-sm font-medium" style="color: var(--color-ink);">FAQ</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="#servicios" class="hidden sm:inline text-sm font-medium" style="color: var(--color-ink);">Ver precios</a>
+          <a href="https://wa.me/5215512345678?text=Hola,%20vi%20su%20sitio%20y%20quiero%20platicar%20de%20mi%20PyME." target="_blank" rel="noopener" class="btn-whatsapp" style="height: 2.5rem; padding-inline: 1.25rem; font-size: 0.875rem;">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main>
+    <section id="hero" aria-label="Hero" class="section-hero">
+      <div class="container-content">
+        <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+
+          <p class="eyebrow" data-animate>AGENCIAS HAY MUCHAS. ESTA ES PARA PYMES.</p>
+
+          <h1 class="h1-hero" data-animate data-delay="1" style="margin-top: 0.5rem;">
+            Tu PyME en internet, sin pelear con el SAT ni con tu agencia.
+          </h1>
+
+          <p class="subhead" data-animate data-delay="2" style="margin-top: 1.5rem;">
+            Tienda online, sitio corporativo o app de citas. Desde $18,000 MXN, lista en 4 semanas, con CFDI y soporte en español. La primera semana no pagas: si no te convence, nos vamos.
+          </p>
+
+          <div class="mono-bar" data-animate data-delay="3" style="margin-top: 2rem; width: 100%; max-width: 33.75rem;">
+            <span>PRECIOS EN MXN</span>
+            <span class="mono-bar-sep">·</span>
+            <span>CFDI 4.0 INCLUIDO</span>
+            <span class="mono-bar-sep">·</span>
+            <span>PRIMERA SEMANA SIN COSTO</span>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-animate data-delay="4" style="margin-top: 2rem; width: 100%;">
+            <a href="https://wa.me/5215512345678?text=Hola,%20vi%20su%20sitio%20y%20quiero%20platicar%20de%20mi%20PyME." target="_blank" rel="noopener" class="btn-whatsapp w-full sm:w-auto">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Escríbenos por WhatsApp</span>
+            </a>
+            <a href="#cta" class="btn-secondary w-full sm:w-auto">
+              <span>Calcula tu precio en 2 min</span>
+            </a>
+          </div>
+
+          <p class="mono-sm flex items-center justify-center gap-1.5" data-animate data-delay="5" style="margin-top: 1.5rem; color: rgba(15,15,14,0.50);">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+            <span>Respondemos WhatsApp en menos de 15 min · Lun a Vie, 9 a 19h</span>
+          </p>
+
+          <p class="mono-sm" data-animate data-delay="6" style="margin-top: 0.75rem; color: rgba(15,15,14,0.50);">
+            Primera semana sin costo. Si no avanzamos al sprint 2, no pagas nada.
+          </p>
+
+        </div>
+      </div>
+    </section>
+    <section id="social-proof" aria-label="PyMEs que ya están en internet" class="section">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>PYMES QUE YA ESTÁN EN INTERNET</p>
+        <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Nada de logos corporativos. Esto es con quién trabajamos.
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          Tiendas, despachos, restaurantes, talleres. Dueños reales con un negocio que ver, no slides en una presentación.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" style="margin-top: 3rem;">
+          <article class="card card-hover" data-animate data-delay="1">
+            <div class="card-photo"><div class="card-photo-inner">MO</div></div>
+            <div style="padding: 1rem;">
+              <span class="badge-vertical" style="position: relative; float: right;">RESTAURANTE</span>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Mariana Ortega</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70);">Aroma Café</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Roma Norte, CDMX</p>
+              <p class="mono-base metric-green" style="margin-top: 0.75rem;">+42 % PEDIDOS POR WHATSAPP EN 3 MESES</p>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-animate data-delay="2">
+            <div class="card-photo"><div class="card-photo-inner">RM</div></div>
+            <div style="padding: 1rem;">
+              <span class="badge-vertical" style="position: relative; float: right;">TALLER</span>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Rafael Mendoza</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70);">Refaccionaria El Rayo</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Del Valle, CDMX</p>
+              <p class="mono-base metric-green" style="margin-top: 0.75rem;">INVENTARIO EN LÍNEA, VENTAS X2 EN 6 MESES</p>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-animate data-delay="3">
+            <div class="card-photo"><div class="card-photo-inner">PL</div></div>
+            <div style="padding: 1rem;">
+              <span class="badge-vertical" style="position: relative; float: right;">DESPACHO</span>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Patricia Lara</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70);">Lara &amp; Asociados Contadores</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">San Pedro, Monterrey</p>
+              <p class="mono-base metric-green" style="margin-top: 0.75rem;">CITAS AGENDADAS SIN LLAMADAS, 18 NUEVOS CLIENTES</p>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-animate data-delay="4">
+            <div class="card-photo"><div class="card-photo-inner">JV</div></div>
+            <div style="padding: 1rem;">
+              <span class="badge-vertical" style="position: relative; float: right;">RETAIL</span>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Jorge Vázquez</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70);">Óptica Mirador</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Centro, Puebla</p>
+              <p class="mono-base metric-green" style="margin-top: 0.75rem;">RFC CONFIGURADO, FACTURA SOLO DESDE EL DÍA 1</p>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-animate data-delay="5">
+            <div class="card-photo"><div class="card-photo-inner">CR</div></div>
+            <div style="padding: 1rem;">
+              <span class="badge-vertical" style="position: relative; float: right;">SERVICIOS</span>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Claudia Ramírez</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70);">Estudio de Yoga Prana</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Coyoacán, CDMX</p>
+              <p class="mono-base metric-green" style="margin-top: 0.75rem;">CLASES LLENAS, LISTA DE ESPERA DESDE LA SEMANA 3</p>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-animate data-delay="6">
+            <div class="card-photo"><div class="card-photo-inner">ET</div></div>
+            <div style="padding: 1rem;">
+              <span class="badge-vertical" style="position: relative; float: right;">TALLER</span>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Eduardo Torres</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70);">Taller Mecánico Torres</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Zapopan, Guadalajara</p>
+              <p class="mono-base metric-green" style="margin-top: 0.75rem;">COTIZACIONES AUTOMÁTICAS, AHORRO DE 6H A LA SEMANA</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-animate style="margin-top: 3rem;">
+          <p class="mono-base flex items-center gap-2" style="color: rgba(15,15,14,0.70);">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" style="color: var(--color-google-yellow);" aria-hidden="true"><path d="M8 1l2.09 4.18L15 5.82l-3.5 3.41.83 4.82L8 11.82l-4.33 2.27.83-4.82L1 5.82l4.91-.64L8 1z"/></svg>
+            <span>4.9 en Google · 87 reseñas de dueños reales</span>
+          </p>
+          <a href="#portafolio" class="btn-tertiary">
+            <span>Ver todos los casos</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="servicios" aria-label="Servicios y precios" class="section">
+      <div class="container-content">
+        <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+          <p class="eyebrow" data-animate>PRODUCTOS CON PRECIO</p>
+          <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+            Tres paquetes. Tres precios. Sin sorpresas.
+          </h2>
+          <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
+            Si tu proyecto cabe en uno de estos, ya sabes cuánto cuesta y cuánto tarda. Si no, te toca uno a medida y lo platicamos por WhatsApp en 15 minutos.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6" style="margin-top: 3rem;">
+
+          <article class="card card-product flex flex-col p-8" data-animate data-delay="1">
+            <p class="eyebrow">TIENDA ONLINE</p>
+            <h3 class="h3-card" style="margin-top: 0.5rem;">Tienda online</h3>
+            <p class="mono-xl" style="margin-top: 0.75rem; color: var(--color-ink);">Desde $18,000 MXN</p>
+            <p class="body-text" style="margin-top: 0.25rem;">Lista en 4 semanas</p>
+            <div style="border-top: 1px solid rgba(15,15,14,0.06); margin-top: 1.5rem; padding-top: 1.5rem;">
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Diseño a medida, sin plantilla</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Hosting y dominio el primer año</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">CFDI 4.0 configurado</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">WhatsApp Business integrado</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Capacitación de 1 hora</span>
+                </li>
+              </ul>
+              <ul class="space-y-1.5" style="margin-top: 1rem;">
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Mantenimiento mensual (Plan Cuidado aparte)</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Pauta en redes sociales</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Fotografía profesional del producto</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5215512345678?text=Hola,%20me%20interesa%20el%20paquete%20Tienda%20online.%20%C2%BFMe%20dan%20detalles%3F" target="_blank" rel="noopener" class="btn-secondary mt-auto" style="margin-top: 1.5rem;">
+              <span>Empezar esta tienda</span>
+            </a>
+          </article>
+
+          <article class="card card-product flex flex-col p-8" data-animate data-delay="2">
+            <p class="eyebrow">SITIO CORPORATIVO</p>
+            <h3 class="h3-card" style="margin-top: 0.5rem;">Sitio corporativo</h3>
+            <p class="mono-xl" style="margin-top: 0.75rem; color: var(--color-ink);">Desde $12,000 MXN</p>
+            <p class="body-text" style="margin-top: 0.25rem;">Lista en 3 semanas</p>
+            <div style="border-top: 1px solid rgba(15,15,14,0.06); margin-top: 1.5rem; padding-top: 1.5rem;">
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Diseño a medida, sin plantilla</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Hosting y dominio el primer año</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">CFDI 4.0 configurado</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Formulario de contacto + WhatsApp</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Capacitación de 1 hora</span>
+                </li>
+              </ul>
+              <ul class="space-y-1.5" style="margin-top: 1rem;">
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Mantenimiento mensual (Plan Cuidado aparte)</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Blog o noticias</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Sistema de reservaciones</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5215512345678?text=Hola,%20me%20interesa%20el%20paquete%20Sitio%20corporativo.%20%C2%BFMe%20dan%20detalles%3F" target="_blank" rel="noopener" class="btn-secondary mt-auto" style="margin-top: 1.5rem;">
+              <span>Empezar este sitio</span>
+            </a>
+          </article>
+
+          <article class="card card-product flex flex-col p-8" data-animate data-delay="3">
+            <p class="eyebrow">APP A MEDIDA</p>
+            <h3 class="h3-card" style="margin-top: 0.5rem;">App de reservaciones o pedidos</h3>
+            <p class="mono-xl" style="margin-top: 0.75rem; color: var(--color-ink);">Desde $35,000 MXN</p>
+            <p class="body-text" style="margin-top: 0.25rem;">Lista en 6 semanas</p>
+            <div style="border-top: 1px solid rgba(15,15,14,0.06); margin-top: 1.5rem; padding-top: 1.5rem;">
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Diseño a medida, sin plantilla</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Hosting y dominio el primer año</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">CFDI 4.0 configurado</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">WhatsApp Business + calendario</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+                  <span class="body-text">Capacitación de 1 hora</span>
+                </li>
+              </ul>
+              <ul class="space-y-1.5" style="margin-top: 1rem;">
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Mantenimiento mensual (Plan Cuidado aparte)</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">App nativa iOS/Android</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">Integración con sistema de inventario externo</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5215512345678?text=Hola,%20me%20interesa%20el%20paquete%20App%20de%20reservaciones.%20%C2%BFMe%20dan%20detalles%3F" target="_blank" rel="noopener" class="btn-secondary mt-auto" style="margin-top: 1.5rem;">
+              <span>Empezar esta app</span>
+            </a>
+          </article>
+
+        </div>
+
+        <div class="flex flex-col items-center text-center" style="margin-top: 2.5rem;">
+          <p class="mono-base" data-animate style="color: rgba(15,15,14,0.70);">
+            Todos los precios en MXN con MSI a 3, 6 y 12 meses. CFDI deducible en tu ISR. Sin anualidades.
+          </p>
+          <a href="#proceso" class="btn-tertiary" data-animate data-delay="1" style="margin-top: 1rem;">
+            <span>¿Necesitas algo a medida? Platicamos en 15 min, sin compromiso</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="proceso" aria-label="Cómo trabajamos" class="section">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>CÓMO TRABAJAMOS</p>
+        <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Cuatro semanas. Cuatro sprints. Cero caja negra.
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          La primera semana no pagas. Si al cerrar el sprint 1 no te convence cómo vamos, nos vamos y te quedas con el wireframe y la propuesta. Así de simple.
+        </p>
+
+        <div style="margin-top: 4rem;">
+          <h3 class="h3-card" data-animate>Método Tracción</h3>
+          <p class="body-lg text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+            No es Agile, no es Scrum, no es Waterfall. Es lo que funciona con PyMEs mexicanas: cuatro sprints de una semana, cada uno con algo tangible en tus manos, cada uno con tu aprobación antes de avanzar.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" style="margin-top: 2rem;">
+            <div data-animate data-delay="1">
+              <p class="mono-phase">01</p>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Descubrir</p>
+              <p class="body-text" style="margin-top: 0.25rem;">Entendemos tu negocio, tus clientes y tus números. No tu "transformación digital". Tu cobranza, tu ticket promedio, tu margen.</p>
+            </div>
+            <div data-animate data-delay="2">
+              <p class="mono-phase">02</p>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Diseñar</p>
+              <p class="body-text" style="margin-top: 0.25rem;">Wireframes, copy y diseño visual. Tú apruebas antes de que toquemos código.</p>
+            </div>
+            <div data-animate data-delay="3">
+              <p class="mono-phase">03</p>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Construir</p>
+              <p class="body-text" style="margin-top: 0.25rem;">Desarrollo, integraciones, CFDI y WhatsApp. Tú ves el avance cada semana, no al final.</p>
+            </div>
+            <div data-animate data-delay="4">
+              <p class="mono-phase">04</p>
+              <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">Escalar</p>
+              <p class="body-text" style="margin-top: 0.25rem;">Lanzamiento, capacitación de tu equipo y plan de mantenimiento. Tu sitio no se queda huérfano.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 4rem;" data-animate>
+          <div class="timeline-wrap flex flex-col lg:flex-row items-start gap-6 lg:gap-0">
+            <div class="timeline-line hidden lg:block"></div>
+            <div class="timeline-item">
+              <div class="timeline-node">S0</div>
+              <p class="font-medium text-sm" style="color: var(--color-ink); margin-top: 0.75rem;">Sin costo</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Discovery + wireframe + propuesta técnica. Cero MXN. Si firmas, esto se descuenta del sprint 1. Si no firmas, te quedas con el wireframe.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-node">S1</div>
+              <p class="font-medium text-sm" style="color: var(--color-ink); margin-top: 0.75rem;">Kickoff</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Diseño visual final + setup de CFDI + WhatsApp Business. Empiezas a ver tu proyecto real.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-node">S2–3</div>
+              <p class="font-medium text-sm" style="color: var(--color-ink); margin-top: 0.75rem;">Build</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Desarrollo, integraciones y pruebas contigo. No te entregamos todo al final: ves avance cada viernes.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-node">S4</div>
+              <p class="font-medium text-sm" style="color: var(--color-ink); margin-top: 0.75rem;">Launch</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Despliegue, capacitación de 1 hora y CFDI del primer mes. Ese día tu PyME está en internet.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-node">+</div>
+              <p class="font-medium text-sm" style="color: var(--color-ink); margin-top: 0.75rem;">Plan Cuidado</p>
+              <p class="mono-sm" style="color: rgba(15,15,14,0.50); margin-top: 0.25rem;">Mantenimiento mensual: hosting, 2 horas de cambios, monitoreo y soporte por WhatsApp. Opcional, cancelas cuando quieras.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="risk-reversal-box" data-animate style="margin-top: 4rem;">
+          <h3 class="h3-card" style="font-size: 1.5rem;">Lo que firma un equipo que confía en lo que entrega.</h3>
+          <ul class="space-y-3" style="margin-top: 1.5rem;">
+            <li class="flex items-start gap-3">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 5px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span class="body-text" style="color: var(--color-ink);">Primera semana sin costo. Si no avanzamos al sprint 2, no pagas nada.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 5px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span class="body-text" style="color: var(--color-ink);">Contrato mes a mes para mantenimiento. Sin anualidades.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 5px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span class="body-text" style="color: var(--color-ink);">Te entregamos el código al final. Sin amarrarte a nosotros.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 5px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span class="body-text" style="color: var(--color-ink);">Si no entregamos en el plazo pactado, te devolvemos el 20 % del proyecto.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div style="margin-top: 4rem;">
+          <h3 class="h3-card" data-animate>No todo proyecto cabe en un paquete.</h3>
+          <p class="body-text" data-animate data-delay="1" style="margin-top: 0.5rem;">Estos son los otros modos de trabajar.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" style="margin-top: 2rem;">
+            <div class="card card-hover p-6" data-animate data-delay="1">
+              <p class="h3-card" style="font-size: 1.25rem;">Proyecto cerrado</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Para tienda, sitio o app con scope definido. Precio fijo, plazo fijo.</p>
+              <p class="mono-sm" style="color: var(--color-accent); margin-top: 0.75rem;">Mejor cuando sabes exactamente qué quieres.</p>
+            </div>
+            <div class="card card-hover p-6" data-animate data-delay="2">
+              <p class="h3-card" style="font-size: 1.25rem;">Sprint mensual</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Para evolucionar tu sitio cada mes. Un sprint, una entrega.</p>
+              <p class="mono-sm" style="color: var(--color-accent); margin-top: 0.75rem;">Mejor cuando tu negocio cambia rápido.</p>
+            </div>
+            <div class="card card-hover p-6" data-animate data-delay="3">
+              <p class="h3-card" style="font-size: 1.25rem;">Equipo dedicado</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Para PyMEs en crecimiento. Un diseñador y un dev asignados a ti.</p>
+              <p class="mono-sm" style="color: var(--color-accent); margin-top: 0.75rem;">Mejor cuando ya tienes un sitio y quieres iterar rápido.</p>
+            </div>
+            <div class="card card-hover p-6" data-animate data-delay="4">
+              <p class="h3-card" style="font-size: 1.25rem;">Pago por resultado</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Para casos especiales. Cobramos cuando medimos X juntos.</p>
+              <p class="mono-sm" style="color: var(--color-accent); margin-top: 0.75rem;">Mejor cuando el objetivo es claro y medible.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4" style="margin-top: 2.5rem;">
+          <a href="/contrato" class="btn-tertiary" data-animate>
+            <span>Ver contrato tipo</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="/metodo" class="btn-tertiary" data-animate data-delay="1">
+            <span>Ver el Método Tracción completo</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="tecnologias" aria-label="Tecnologías e integraciones" class="section">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>CON QUÉ TRABAJAMOS</p>
+        <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Stack moderno. Integraciones mexicanas. Cero magia.
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          Las herramientas que usa un equipo serio, más las que tu PyME mexicana necesita y que ninguna agencia estadounidense te va a integrar: CFDI, WhatsApp Business, Mercado Pago y un PAC autorizado por el SAT.
+        </p>
+
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-6" style="margin-top: 3rem;">
+          <div data-animate data-delay="1">
+            <p class="tech-category-label">Frontend</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-2" style="margin-top: 0.75rem;">
+              <span class="tech-name">Next.js</span>
+              <span class="tech-name">React</span>
+              <span class="tech-name">Vue</span>
+              <span class="tech-name">Astro</span>
+            </div>
+          </div>
+          <div data-animate data-delay="2">
+            <p class="tech-category-label">Backend</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-2" style="margin-top: 0.75rem;">
+              <span class="tech-name">Node.js</span>
+              <span class="tech-name">Python</span>
+              <span class="tech-name">Go</span>
+            </div>
+          </div>
+          <div data-animate data-delay="3">
+            <p class="tech-category-label">CMS y e-commerce</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-2" style="margin-top: 0.75rem;">
+              <span class="tech-name">Shopify</span>
+              <span class="tech-name">Sanity</span>
+              <span class="tech-name">WordPress headless</span>
+              <span class="tech-name">Medusa</span>
+            </div>
+          </div>
+          <div data-animate data-delay="4">
+            <p class="tech-category-label">Hosting y edge</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-2" style="margin-top: 0.75rem;">
+              <span class="tech-name">Vercel</span>
+              <span class="tech-name">AWS</span>
+              <span class="tech-name">Cloudflare</span>
+            </div>
+          </div>
+          <div data-animate data-delay="5">
+            <p class="tech-category-label">Pagos</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-2" style="margin-top: 0.75rem;">
+              <span class="tech-name">Stripe</span>
+              <span class="tech-name">Mercado Pago</span>
+              <span class="tech-name">Conekta</span>
+              <span class="tech-name">PayPal</span>
+            </div>
+          </div>
+          <div data-animate data-delay="6">
+            <p class="tech-category-label">IA</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-2" style="margin-top: 0.75rem;">
+              <span class="tech-name">OpenAI</span>
+              <span class="tech-name">Anthropic</span>
+              <span class="tech-name">Hugging Face</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 4rem;">
+          <p class="tech-category-label" data-animate>INTEGRACIONES PYME-MX</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" style="margin-top: 1.5rem;">
+            <div class="card card-hover p-6" data-animate data-delay="1">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent);" aria-hidden="true">
+                <rect x="6" y="4" width="20" height="24" rx="2"/>
+                <line x1="10" y1="10" x2="18" y2="10"/>
+                <line x1="10" y1="14" x2="18" y2="14"/>
+                <circle cx="20" cy="22" r="3"/>
+              </svg>
+              <p class="h3-card" style="font-size: 1.125rem; margin-top: 1rem;">CFDI 4.0 + PAC autorizado</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Tu tienda o sistema emite facturas electrónicas válidas para el SAT sin que tú toques el portal. El PAC lo resolvemos nosotros, tú no gestionas trámites.</p>
+            </div>
+            <div class="card card-hover p-6" data-animate data-delay="2">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent);" aria-hidden="true">
+                <path d="M6 8 Q6 6 8 6 L24 6 Q26 6 26 8 L26 20 Q26 22 24 22 L14 22 L10 26 L10 22 L8 22 Q6 22 6 20 Z"/>
+                <circle cx="12" cy="14" r="0.8" fill="currentColor"/>
+                <circle cx="16" cy="14" r="0.8" fill="currentColor"/>
+                <circle cx="20" cy="14" r="0.8" fill="currentColor"/>
+              </svg>
+              <p class="h3-card" style="font-size: 1.125rem; margin-top: 1rem;">WhatsApp Business API</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Pedidos, reservaciones y soporte directo en el chat que tu cliente ya usa. No le pides que se baje nada, no le pides que aprenda nada nuevo.</p>
+            </div>
+            <div class="card card-hover p-6" data-animate data-delay="3">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent);" aria-hidden="true">
+                <path d="M4 14 L16 4 L28 14"/>
+                <path d="M6 14 L6 26 L26 26 L26 14"/>
+                <line x1="12" y1="14" x2="12" y2="26"/>
+                <line x1="20" y1="14" x2="20" y2="26"/>
+              </svg>
+              <p class="h3-card" style="font-size: 1.125rem; margin-top: 1rem;">Mercado Libre y Mercado Pago</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Si vendes en Mercado Libre, sincronizamos catálogo, stock y órdenes con tu tienda. Si cobras con Mercado Pago, lo conectamos a tu web y a tu CFDI.</p>
+            </div>
+            <div class="card card-hover p-6" data-animate data-delay="4">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent);" aria-hidden="true">
+                <rect x="4" y="8" width="24" height="16" rx="2"/>
+                <line x1="4" y1="13" x2="28" y2="13"/>
+                <line x1="8" y1="18" x2="14" y2="18"/>
+              </svg>
+              <p class="h3-card" style="font-size: 1.125rem; margin-top: 1rem;">Herramientas locales de pago</p>
+              <p class="body-text" style="margin-top: 0.5rem;">Conekta, OXXO Pay, transferencia SPEI, tarjetas Banamex, BBVA y Santander. Tus clientes pagan como quieren, tú cobras como necesitas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center" data-animate style="margin-top: 2.5rem;">
+          <p class="mono-base" style="color: rgba(15,15,14,0.70);">
+            Y si tu stack no está aquí, lo integramos. Lo hemos hecho con sistemas de inventario propietarios, ERPs viejos y CRMs raros.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4" style="margin-top: 2rem;">
+          <a href="#portafolio" class="btn-tertiary" data-animate>
+            <span>Ver casos que usan este stack</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="https://wa.me/5215512345678?text=Hola,%20quiero%20hablar%20con%20un%20dev%20sobre%20mi%20proyecto." target="_blank" rel="noopener" class="btn-tertiary" data-animate data-delay="1">
+            <span>Hablar con un dev sobre tu proyecto</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="portafolio" aria-label="Portafolio de casos reales" class="section">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>CASOS REALES, NO LOGOS</p>
+        <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Estos son los dueños. Estas son las métricas.
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          Nada de "aumentamos 1,258 % de SQLs para enterprise". Esto es con quién trabajamos: gente con un negocio que ver, una colonia y un contador.
+        </p>
+
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar casos por vertical" style="margin-top: 2rem;">
+          <button class="filter-pill active" data-filter="todos" role="tab" aria-selected="true">TODOS</button>
+          <button class="filter-pill" data-filter="retail" role="tab" aria-selected="false">RETAIL</button>
+          <button class="filter-pill" data-filter="despacho" role="tab" aria-selected="false">DESPACHO</button>
+          <button class="filter-pill" data-filter="restaurante" role="tab" aria-selected="false">RESTAURANTE</button>
+          <button class="filter-pill" data-filter="taller" role="tab" aria-selected="false">TALLER</button>
+          <button class="filter-pill" data-filter="servicios" role="tab" aria-selected="false">SERVICIOS</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" style="margin-top: 2rem;">
+
+          <article class="card card-hover" data-case="restaurante" data-animate data-delay="1">
+            <div style="position: relative;">
+              <div class="card-photo card-photo-lg"><div class="card-photo-inner">AC</div></div>
+              <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">RESTAURANTE</span>
+            </div>
+            <div style="padding: 1.25rem;">
+              <h3 class="h3-card" style="font-size: 1.375rem;">Aroma Café</h3>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70); margin-top: 0.25rem;">Mariana Ortega · Roma Norte, CDMX</p>
+              <p class="mono-lg metric-green" style="margin-top: 0.75rem;">+42 % PEDIDOS POR WHATSAPP EN 3 MESES</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.60); margin-top: 0.5rem;">Tienda online + WhatsApp Business</p>
+              <a href="/casos/aroma-cafe" class="btn-tertiary" style="margin-top: 0.75rem;">
+                <span>Leer caso</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-case="taller" data-animate data-delay="2">
+            <div style="position: relative;">
+              <div class="card-photo card-photo-lg"><div class="card-photo-inner">ER</div></div>
+              <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">TALLER</span>
+            </div>
+            <div style="padding: 1.25rem;">
+              <h3 class="h3-card" style="font-size: 1.375rem;">Refaccionaria El Rayo</h3>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70); margin-top: 0.25rem;">Rafael Mendoza · Del Valle, CDMX</p>
+              <p class="mono-lg metric-green" style="margin-top: 0.75rem;">INVENTARIO EN LÍNEA, VENTAS X2 EN 6 MESES</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.60); margin-top: 0.5rem;">Tienda online + sincronización de inventario</p>
+              <a href="/casos/refaccionaria-el-rayo" class="btn-tertiary" style="margin-top: 0.75rem;">
+                <span>Leer caso</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-case="despacho" data-animate data-delay="3">
+            <div style="position: relative;">
+              <div class="card-photo card-photo-lg"><div class="card-photo-inner">LA</div></div>
+              <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">DESPACHO</span>
+            </div>
+            <div style="padding: 1.25rem;">
+              <h3 class="h3-card" style="font-size: 1.375rem;">Lara &amp; Asociados Contadores</h3>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70); margin-top: 0.25rem;">Patricia Lara · San Pedro, Monterrey</p>
+              <p class="mono-lg metric-green" style="margin-top: 0.75rem;">CITAS AGENDADAS SIN LLAMADAS, 18 NUEVOS CLIENTES</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.60); margin-top: 0.5rem;">Sitio corporativo + app de reservaciones</p>
+              <a href="/casos/lara-asociados" class="btn-tertiary" style="margin-top: 0.75rem;">
+                <span>Leer caso</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-case="retail" data-animate data-delay="4">
+            <div style="position: relative;">
+              <div class="card-photo card-photo-lg"><div class="card-photo-inner">OM</div></div>
+              <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">RETAIL</span>
+            </div>
+            <div style="padding: 1.25rem;">
+              <h3 class="h3-card" style="font-size: 1.375rem;">Óptica Mirador</h3>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70); margin-top: 0.25rem;">Jorge Vázquez · Centro, Puebla</p>
+              <p class="mono-lg metric-green" style="margin-top: 0.75rem;">RFC CONFIGURADO, FACTURA SOLO DESDE EL DÍA 1</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.60); margin-top: 0.5rem;">Tienda online + CFDI 4.0</p>
+              <a href="/casos/optica-mirador" class="btn-tertiary" style="margin-top: 0.75rem;">
+                <span>Leer caso</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-case="servicios" data-animate data-delay="5">
+            <div style="position: relative;">
+              <div class="card-photo card-photo-lg"><div class="card-photo-inner">YP</div></div>
+              <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">SERVICIOS</span>
+            </div>
+            <div style="padding: 1.25rem;">
+              <h3 class="h3-card" style="font-size: 1.375rem;">Estudio de Yoga Prana</h3>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70); margin-top: 0.25rem;">Claudia Ramírez · Coyoacán, CDMX</p>
+              <p class="mono-lg metric-green" style="margin-top: 0.75rem;">CLASES LLENAS, LISTA DE ESPERA DESDE LA SEMANA 3</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.60); margin-top: 0.5rem;">App de reservaciones + WhatsApp Business</p>
+              <a href="/casos/yoga-prana" class="btn-tertiary" style="margin-top: 0.75rem;">
+                <span>Leer caso</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card-hover" data-case="taller" data-animate data-delay="6">
+            <div style="position: relative;">
+              <div class="card-photo card-photo-lg"><div class="card-photo-inner">TM</div></div>
+              <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">TALLER</span>
+            </div>
+            <div style="padding: 1.25rem;">
+              <h3 class="h3-card" style="font-size: 1.375rem;">Taller Mecánico Torres</h3>
+              <p class="text-sm" style="color: rgba(15,15,14,0.70); margin-top: 0.25rem;">Eduardo Torres · Zapopan, Guadalajara</p>
+              <p class="mono-lg metric-green" style="margin-top: 0.75rem;">COTIZACIONES AUTOMÁTICAS, AHORRO DE 6H A LA SEMANA</p>
+              <p class="text-sm" style="color: rgba(15,15,14,0.60); margin-top: 0.5rem;">Sitio corporativo + asistente de WhatsApp</p>
+              <a href="/casos/taller-torres" class="btn-tertiary" style="margin-top: 0.75rem;">
+                <span>Leer caso</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="text-center" data-animate style="margin-top: 2.5rem;">
+          <a href="/casos" class="btn-tertiary">
+            <span>Ver los 24 casos que tenemos</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="beneficios" aria-label="Beneficios" class="section">
+      <div class="container-content">
+        <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+          <p class="eyebrow" data-animate>QUÉ TE DAMOS</p>
+          <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+            Lo que una PyME como la tuya necesita. Nada más.
+          </h2>
+          <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
+            Sin paquetes inflados, sin retainer eterno, sin "transformación digital". Cosas que puedes medir en tu cobranza, no en slides de una presentación.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" style="margin-top: 3rem;">
+
+          <div class="card-benefit" data-animate data-delay="1">
+            <svg class="benefit-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 4 L26 14 L14 26 L4 16 L4 6 L16 4 Z"/>
+              <circle cx="9" cy="11" r="1.5"/>
+            </svg>
+            <h3 class="h3-card" style="font-size: 1.375rem; margin-top: 1rem;">Precio público en MXN</h3>
+            <p class="body-text" style="margin-top: 0.5rem;">Sabes cuánto cuesta antes de hablar con nadie. Si no te alcanza, te lo decimos en la calculadora, no en una llamada incómoda.</p>
+          </div>
+
+          <div class="card-benefit" data-animate data-delay="2">
+            <svg class="benefit-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="16" cy="16" r="12"/>
+              <polyline points="11,16 15,20 22,10"/>
+            </svg>
+            <h3 class="h3-card" style="font-size: 1.375rem; margin-top: 1rem;">Tiempo garantizado</h3>
+            <p class="body-text" style="margin-top: 0.5rem;">Tu tienda en 4 semanas. Si no entregamos en el plazo, te devolvemos el 20 %. Está en el contrato, no en el copy de la web.</p>
+          </div>
+
+          <div class="card-benefit" data-animate data-delay="3">
+            <svg class="benefit-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="4" width="20" height="24" rx="2"/>
+              <line x1="10" y1="10" x2="18" y2="10"/>
+              <line x1="10" y1="14" x2="18" y2="14"/>
+              <circle cx="20" cy="22" r="3"/>
+            </svg>
+            <h3 class="h3-card" style="font-size: 1.375rem; margin-top: 1rem;">CFDI y SAT incluidos</h3>
+            <p class="body-text" style="margin-top: 0.5rem;">Tu web factura electrónicamente sin que tú toques el portal del SAT. El PAC y los trámites los resolvemos nosotros.</p>
+          </div>
+
+          <div class="card-benefit" data-animate data-delay="4">
+            <svg class="benefit-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 8 Q6 6 8 6 L24 6 Q26 6 26 8 L26 20 Q26 22 24 22 L14 22 L10 26 L10 22 L8 22 Q6 22 6 20 Z"/>
+              <circle cx="12" cy="14" r="0.8" fill="currentColor"/>
+              <circle cx="16" cy="14" r="0.8" fill="currentColor"/>
+              <circle cx="20" cy="14" r="0.8" fill="currentColor"/>
+            </svg>
+            <h3 class="h3-card" style="font-size: 1.375rem; margin-top: 1rem;">WhatsApp como canal</h3>
+            <p class="body-text" style="margin-top: 0.5rem;">Reservaciones, pedidos y soporte por WhatsApp, no por formulario. Tu cliente ya lo usa, no le pidas que aprenda otro.</p>
+          </div>
+
+          <div class="card-benefit" data-animate data-delay="5">
+            <svg class="benefit-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 4 L26 8 L26 16 Q26 22 16 28 Q6 22 6 16 L6 8 Z"/>
+              <polyline points="10,16 14,16 16,12 18,18 20,16 24,16"/>
+            </svg>
+            <h3 class="h3-card" style="font-size: 1.375rem; margin-top: 1rem;">Mantenimiento post-launch</h3>
+            <p class="body-text" style="margin-top: 0.5rem;">Plan Cuidado desde $1,500 MXN al mes. Hosting, 2 horas de cambios, monitoreo y soporte por WhatsApp. Opcional y cancelable.</p>
+          </div>
+
+          <div class="card-benefit" data-animate data-delay="6">
+            <svg class="benefit-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="8" width="24" height="16" rx="2"/>
+              <line x1="4" y1="13" x2="28" y2="13"/>
+              <polyline points="10,19 14,21 20,17"/>
+            </svg>
+            <h3 class="h3-card" style="font-size: 1.375rem; margin-top: 1rem;">Facturación deducible + MSI</h3>
+            <p class="body-text" style="margin-top: 0.5rem;">Paga a 3, 6 o 12 meses con tarjeta. Te emitimos CFDI para que deduzcas el proyecto en tu declaración anual de ISR.</p>
+          </div>
+
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-6" style="margin-top: 2.5rem;">
+          <a href="#proceso" class="btn-tertiary" data-animate>
+            <span>Ver cómo lo hacemos</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="#cta" class="btn-tertiary" data-animate data-delay="1">
+            <span>Calcular mi precio</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="comparativa" aria-label="Comparativa" class="section">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>POR QUÉ NO SOMOS LA AGENCIA TÍPICA</p>
+        <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Lo que te han hecho otras agencias (y lo que haremos distinto).
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          No decimos nombres. Decimos prácticas. Si alguna te suena, ya sabes por qué estás leyendo esto.
+        </p>
+
+        <div data-animate data-delay="3" style="margin-top: 3rem; border: 1px solid rgba(15,15,14,0.10); border-radius: 12px; overflow: hidden;">
+          <div class="comparison-header">
+            <div class="comparison-header-cell" style="color: rgba(15,15,14,0.50);">AGENCIA TÍPICA</div>
+            <div class="comparison-header-cell" style="color: var(--color-accent); background-color: rgba(14,94,74,0.04);">NOSOTROS</div>
+          </div>
+
+          <div class="comparison-row">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>No te entrega el código</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>Te entregamos el código al final</span>
+            </div>
+          </div>
+
+          <div class="comparison-row">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>Te amarra a retainer anual</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>Contrato mes a mes</span>
+            </div>
+          </div>
+
+          <div class="comparison-row">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>No sabe qué es un CFDI</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>Facturación 4.0 lista y deducible</span>
+            </div>
+          </div>
+
+          <div class="comparison-row">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>Cobran por "descubrir" tu proyecto</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>Primera semana sin costo</span>
+            </div>
+          </div>
+
+          <div class="comparison-row">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>No responde tras el pago</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>WhatsApp con respuesta en menos de 15 min</span>
+            </div>
+          </div>
+
+          <div class="comparison-row">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>Junior disfrazado de senior</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>Equipo senior, sin bait-and-switch</span>
+            </div>
+          </div>
+
+          <div class="comparison-row">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>Esconde los precios</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>Precios públicos en MXN</span>
+            </div>
+          </div>
+
+          <div class="comparison-row" style="border-bottom: none;">
+            <div class="comparison-cell comparison-cell-typical">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: rgba(15,15,14,0.40); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
+              <span>Sitio que parece de 2010</span>
+            </div>
+            <div class="comparison-cell comparison-cell-us">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><polyline points="3,8 7,12 13,4"/></svg>
+              <span>Diseño moderno, sin plantilla</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-animate style="margin-top: 2rem;">
+          <p class="mono-base flex items-center gap-2" style="color: rgba(15,15,14,0.70);">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" style="color: var(--color-google-yellow);" aria-hidden="true"><path d="M8 1l2.09 4.18L15 5.82l-3.5 3.41.83 4.82L8 11.82l-4.33 2.27.83-4.82L1 5.82l4.91-.64L8 1z"/></svg>
+            <span>4.9 en Google · 87 reseñas de dueños reales</span>
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6" style="margin-top: 2rem;">
+          <a href="#proceso" class="btn-tertiary" data-animate>
+            <span>Ver cómo trabajamos</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="#servicios" class="btn-tertiary" data-animate data-delay="1">
+            <span>Ver precios</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="faq" aria-label="Preguntas frecuentes" class="section">
+      <div class="container-content">
+        <div class="flex flex-col items-center text-center">
+          <p class="eyebrow" data-animate>DUDAS REALES</p>
+          <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+            Lo que te estás preguntando ahora mismo.
+          </h2>
+        </div>
+
+        <div class="text-narrow" style="margin-inline: auto; margin-top: 3rem;">
+
+          <div data-faq-block data-animate style="margin-top: 2rem;">
+            <p class="tech-category-label" style="margin-bottom: 0.5rem;">DINERO</p>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-1">
+                <span>¿Puedo deducir el sitio en mi ISR?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-1" role="region">
+                <div class="accordion-content-inner">Sí. Emitimos CFDI 4.0 a nombre de tu negocio o persona física con actividad empresarial. Lo presentas en tu declaración anual como gasto deducible. Si tu contador tiene dudas, lo platicamos con él.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span>¿Puedo pagar a meses sin intereses?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-2" role="region">
+                <div class="accordion-content-inner">Sí, con tarjeta de crédito a 3, 6 o 12 MSI. También aceptamos transferencia SPEI y depósito en banca. El precio es el mismo en todos los casos: no te cobramos extra por MSI.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span>¿El precio incluye IVA?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-3" role="region">
+                <div class="accordion-content-inner">Sí. Todos los precios publicados son finales con IVA incluido. Lo que ves es lo que pagas.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-4">
+                <span>¿Qué pasa si no entregan en el plazo?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-4" role="region">
+                <div class="accordion-content-inner">Te devolvemos el 20 % del valor del proyecto. Está en el contrato, no es una promesa de marketing. El plazo se cuenta desde el kickoff, no desde el primer contacto.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-5">
+                <span>¿Por qué publican precios si otras agencias no?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-5" role="region">
+                <div class="accordion-content-inner">Porque tu tiempo vale. Saber si puedes pagar antes de hablar con un vendedor es respeto. Las agencias que esconden precios lo hacen para subirte el ticket en la llamada. Nosotros no.</div>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-block data-animate data-delay="1" style="margin-top: 2.5rem;">
+            <p class="tech-category-label" style="margin-bottom: 0.5rem;">CONFIANZA</p>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-6">
+                <span>¿Y si me roban el código?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-6" role="region">
+                <div class="accordion-content-inner">No puede pasar. Te entregamos el código fuente al final del proyecto, en un repositorio a tu nombre. Si mañana dejamos de existir, tu sitio sigue funcionando y otro equipo puede tomarlo.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-7">
+                <span>¿Cómo sé que no van a desaparecer tras el pago?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-7" role="region">
+                <div class="accordion-content-inner">Contrato mes a mes para mantenimiento, sin anualidad. Si no respondemos, cancelas. No tenemos incentivo a desaparecer: nuestro negocio depende de que sigas con nosotros por gusto, no por obligación.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-8">
+                <span>¿Me entregan el código fuente?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-8" role="region">
+                <div class="accordion-content-inner">Sí, siempre. En un repo de GitHub o GitLab a tu nombre, con documentación y un README que explica cómo levantar el proyecto. No es un favor, es parte del entrega.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-9">
+                <span>¿Hay contrato mes a mes o anualidad?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-9" role="region">
+                <div class="accordion-content-inner">Mes a mes para mantenimiento (Plan Cuidado y Plan Crecer). Proyecto cerrado se paga por hitos: 30 % al inicio, 40 % al diseño aprobado, 30 % al lanzamiento. Cero anualidades.</div>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-block data-animate data-delay="2" style="margin-top: 2.5rem;">
+            <p class="tech-category-label" style="margin-bottom: 0.5rem;">TÉCNICO</p>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-10">
+                <span>¿Mi web va a facturar CFDI automáticamente?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-10" role="region">
+                <div class="accordion-content-inner">Sí, si contratas ese módulo. Tu tienda emite CFDI por cada venta al cliente final y lo manda al SAT sin que tú toques el portal. Tú solo descargas tu reporte mensual para tu contador.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-11">
+                <span>¿Puedo recibir pedidos por WhatsApp?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-11" role="region">
+                <div class="accordion-content-inner">Sí. Integramos WhatsApp Business para que los clientes te escriban y el sistema tome el pedido, lo guarde y te lo mande. Si no puedes responder en el momento, un asistente con IA responde por ti con tu tarifa y tus tiempos.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-12">
+                <span>¿Necesito saber de tecnología para administrarla?</span>
+                <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg>
+              </button>
+              <div class="accordion-content" id="faq-12" role="region">
+                <div class="accordion-content-inner">No. Te damos una capacitación de 1 hora y un panel simple. Si sabes usar WhatsApp, sabes usar tu sitio. Para cambios mayores, está el Plan Cuidado.</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-6" data-animate style="margin-top: 2.5rem;">
+          <a href="https://wa.me/5215512345678?text=Hola,%20tengo%20una%20duda:" target="_blank" rel="noopener" class="btn-tertiary">
+            <span>¿Tu duda no está aquí? Escríbenos por WhatsApp</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="/contrato" class="btn-tertiary">
+            <span>Ver contrato tipo</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="cta" aria-label="Contacto" class="section-cta">
+      <div class="container-content">
+        <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+
+          <p class="eyebrow" data-animate style="color: var(--color-accent-bright);">EMPEZAR</p>
+
+          <h2 class="h1-hero" data-animate data-delay="1" style="margin-top: 0.5rem; color: var(--color-on-dark);">
+            Tu PyME en internet. Esta semana.
+          </h2>
+
+          <p class="subhead" data-animate data-delay="2" style="margin-top: 1.5rem; color: rgba(250, 250, 247, 0.80);">
+            Escríbenos por WhatsApp o calcula tu precio en 2 minutos. Sin call de ventas, sin formulario eterno, sin "te contactamos en 24 horas".
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-animate data-delay="4" style="margin-top: 2rem; width: 100%;">
+            <a href="https://wa.me/5215512345678?text=Hola,%20vi%20su%20sitio%20y%20quiero%20empezar." target="_blank" rel="noopener" class="btn-whatsapp w-full sm:w-auto">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Escríbenos por WhatsApp</span>
+            </a>
+            <a href="/calculadora" class="btn-secondary btn-on-dark w-full sm:w-auto">
+              <span>Calcula tu precio en 2 min</span>
+            </a>
+          </div>
+
+          <p class="mono-sm" data-animate data-delay="6" style="margin-top: 1.5rem; color: rgba(250, 250, 247, 0.60);">
+            Primera semana sin costo. Si no avanzamos, no pagas.
+          </p>
+
+          <p class="mono-sm" data-animate data-delay="6" style="margin-top: 0.5rem; color: rgba(250, 250, 247, 0.50);">
+            Lun a Vie, 9 a 19h · Respondemos WhatsApp en menos de 15 min · 55 1234 5678
+          </p>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="border-t" style="border-color: rgba(15, 15, 14, 0.10);">
+    <div class="container-content" style="padding-block: 4rem;">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h2 class="text-sm font-medium mb-4" style="color: var(--color-ink);">Productos</h2>
+          <ul class="space-y-2">
+            <li><a href="#servicios" class="text-sm" style="color: rgba(15,15,14,0.70);">Tienda online</a></li>
+            <li><a href="#servicios" class="text-sm" style="color: rgba(15,15,14,0.70);">Sitio corporativo</a></li>
+            <li><a href="#servicios" class="text-sm" style="color: rgba(15,15,14,0.70);">App de reservaciones</a></li>
+            <li><a href="#servicios" class="text-sm" style="color: rgba(15,15,14,0.70);">A medida</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-sm font-medium mb-4" style="color: var(--color-ink);">Empresa</h2>
+          <ul class="space-y-2">
+            <li><a href="/manifiesto" class="text-sm" style="color: rgba(15,15,14,0.70);">Manifiesto</a></li>
+            <li><a href="/metodo" class="text-sm" style="color: rgba(15,15,14,0.70);">Método Tracción</a></li>
+            <li><a href="#portafolio" class="text-sm" style="color: rgba(15,15,14,0.70);">Casos</a></li>
+            <li><a href="/empleo" class="text-sm" style="color: rgba(15,15,14,0.70);">Empleo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-sm font-medium mb-4" style="color: var(--color-ink);">Recursos</h2>
+          <ul class="space-y-2">
+            <li><a href="#cta" class="text-sm" style="color: rgba(15,15,14,0.70);">Calculadora</a></li>
+            <li><a href="/blog" class="text-sm" style="color: rgba(15,15,14,0.70);">Blog PyME</a></li>
+            <li><a href="/plantillas" class="text-sm" style="color: rgba(15,15,14,0.70);">Plantillas gratis</a></li>
+            <li><a href="/como-deducir-tu-web" class="text-sm" style="color: rgba(15,15,14,0.70);">Cómo deducir tu web en tu ISR</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-sm font-medium mb-4" style="color: var(--color-ink);">Contacto</h2>
+          <ul class="space-y-2">
+            <li><a href="https://wa.me/5215512345678" target="_blank" rel="noopener" class="text-sm" style="color: rgba(15,15,14,0.70);">WhatsApp</a></li>
+            <li><a href="tel:+525512345678" class="text-sm" style="color: rgba(15,15,14,0.70);">55 1234 5678</a></li>
+            <li><a href="mailto:hola@dpardo.dev" class="text-sm" style="color: rgba(15,15,14,0.70);">hola@dpardo.dev</a></li>
+            <li><span class="text-sm" style="color: rgba(15,15,14,0.70);">Ciudad de México</span></li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-top: 3rem;">
+        <p class="h3-card" style="font-size: 1.5rem;">Hecho en México, para PyMEs mexicanas.</p>
+      </div>
+      <div style="margin-top: 1.5rem;" class="mono-sm" style="color: rgba(15,15,14,0.50); font-family: var(--font-mono); font-size: 0.8125rem;">
+        <p>RFC: XXX010101XXX · CFDI 4.0 · SAT registro XXXXX · PAC partner: Folio</p>
+      </div>
+      <div style="margin-top: 1rem;">
+        <p class="text-sm" style="color: rgba(15,15,14,0.50);">
+          <a href="/privacidad" style="color: rgba(15,15,14,0.50);">Aviso de privacidad</a> ·
+          <a href="/terminos" style="color: rgba(15,15,14,0.50);">Términos</a> ·
+          <a href="/contrato" style="color: rgba(15,15,14,0.50);">Contrato tipo</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Floating WhatsApp ===== -->
+  <div class="floating-wa" id="floatingWa">
+    <div class="floating-wa-badge" id="floatingWaBadge">Respondemos en menos de 15 min</div>
+    <a href="https://wa.me/5215512345678?text=Hola,%20vi%20su%20sitio%20y%20quiero%20platicar%20de%20mi%20PyME." target="_blank" rel="noopener" class="floating-wa-circle" aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <!-- ===== Script ===== -->
+  <script>
+    (function() {
+      'use strict';
+
+      // --- IntersectionObserver for scroll animations ---
+      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+        document.querySelectorAll('[data-animate]').forEach(function(el) {
+          observer.observe(el);
+        });
+      } else {
+        document.querySelectorAll('[data-animate]').forEach(function(el) {
+          el.classList.add('in-view');
+        });
+      }
+
+      // --- Sticky header scrolled state ---
+      var header = document.getElementById('header');
+      var hero = document.getElementById('hero');
+      var floatingWa = document.getElementById('floatingWa');
+      var scrollCount = 0;
+
+      function onScroll() {
+        if (window.scrollY > 10) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+        scrollCount++;
+        if (scrollCount > 1 && floatingWa) {
+          floatingWa.classList.add('visible');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // --- Accordion (FAQ) ---
+      document.querySelectorAll('.accordion-trigger').forEach(function(trigger) {
+        trigger.addEventListener('click', function() {
+          var expanded = trigger.getAttribute('aria-expanded') === 'true';
+          var content = document.getElementById(trigger.getAttribute('aria-controls'));
+          // Close others in same block
+          var block = trigger.closest('[data-faq-block]');
+          if (block) {
+            block.querySelectorAll('.accordion-trigger').forEach(function(other) {
+              if (other !== trigger) {
+                other.setAttribute('aria-expanded', 'false');
+                var otherContent = document.getElementById(other.getAttribute('aria-controls'));
+                if (otherContent) otherContent.style.maxHeight = '0';
+              }
+            });
+          }
+          if (expanded) {
+            trigger.setAttribute('aria-expanded', 'false');
+            if (content) content.style.maxHeight = '0';
+          } else {
+            trigger.setAttribute('aria-expanded', 'true');
+            if (content) content.style.maxHeight = content.scrollHeight + 'px';
+          }
+        });
+      });
+
+      // --- Filters (Portafolio) ---
+      document.querySelectorAll('[data-filter]').forEach(function(pill) {
+        pill.addEventListener('click', function() {
+          var filter = pill.getAttribute('data-filter');
+          document.querySelectorAll('[data-filter]').forEach(function(p) {
+            p.classList.remove('active');
+          });
+          pill.classList.add('active');
+          document.querySelectorAll('[data-case]').forEach(function(card) {
+            if (filter === 'todos' || card.getAttribute('data-case') === filter) {
+              card.style.display = '';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

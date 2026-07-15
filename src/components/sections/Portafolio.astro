@@ -1,0 +1,56 @@
+---
+import { cases, verticalFilters } from '../../data/cases.ts';
+---
+
+<section id="portafolio" aria-label="Portafolio de casos reales" class="section">
+  <div class="container-content">
+    <p class="eyebrow" data-animate>CASOS REALES, NO LOGOS</p>
+    <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+      Estos son los dueños. Estas son las métricas.
+    </h2>
+    <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+      Nada de "aumentamos 1,258 % de SQLs para enterprise". Esto es con quién trabajamos: gente con un negocio que ver, una colonia y un contador.
+    </p>
+
+    <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar casos por vertical" style="margin-top: 2rem;">
+      {verticalFilters.map((f, i) => (
+        <button
+          class={`filter-pill ${i === 0 ? 'active' : ''}`}
+          data-filter={f.value}
+          role="tab"
+          aria-selected={i === 0 ? 'true' : 'false'}
+        >
+          {f.label}
+        </button>
+      ))}
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" style="margin-top: 2rem;">
+      {cases.map((c, i) => (
+        <article class="card card-hover" data-case={c.vertical} data-animate data-delay={String(Math.min(i + 1, 6))}>
+          <div style="position: relative;">
+            <div class="card-photo card-photo-lg"><div class="card-photo-inner">{c.ownerInitials}</div></div>
+            <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">{c.vertical.toUpperCase()}</span>
+          </div>
+          <div style="padding: 1.25rem;">
+            <h3 class="h3-card" style="font-size: 1.375rem;">{c.business}</h3>
+            <p class="text-sm" style="color: rgba(15,15,14,0.70); margin-top: 0.25rem;">{c.owner} · {c.location}</p>
+            <p class="mono-lg metric-green" style="margin-top: 0.75rem;">{c.metric}</p>
+            <p class="text-sm" style="color: rgba(15,15,14,0.60); margin-top: 0.5rem;">{c.service}</p>
+            <a href={`/casos/${c.slug}`} class="btn-tertiary" style="margin-top: 0.75rem;">
+              <span>Leer caso</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div class="text-center" data-animate style="margin-top: 2.5rem;">
+      <a href="/casos" class="btn-tertiary">
+        <span>Ver los 24 casos que tenemos</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>

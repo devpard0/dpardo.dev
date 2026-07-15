@@ -1,0 +1,67 @@
+---
+import { products } from '../../data/products.ts';
+import { waLink } from '../../data/site.ts';
+import Icon from '../shared/Icon.astro';
+---
+
+<section id="servicios" aria-label="Servicios y precios" class="section">
+  <div class="container-content">
+    <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+      <p class="eyebrow" data-animate>PRODUCTOS CON PRECIO</p>
+      <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+        Tres paquetes. Tres precios. Sin sorpresas.
+      </h2>
+      <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
+        Si tu proyecto cabe en uno de estos, ya sabes cuánto cuesta y cuánto tarda. Si no, te toca uno a medida y lo platicamos por WhatsApp en 15 minutos.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6" style="margin-top: 3rem;">
+      {products.map((p, i) => (
+        <article class="card card-product flex flex-col p-8" data-animate data-delay={String(i + 1)}>
+          <p class="eyebrow">{p.eyebrow}</p>
+          <h3 class="h3-card" style="margin-top: 0.5rem;">{p.name}</h3>
+          <p class="mono-xl" style="margin-top: 0.75rem; color: var(--color-ink);">{p.price}</p>
+          <p class="body-text" style="margin-top: 0.25rem;">{p.plazo}</p>
+          <div style="border-top: 1px solid rgba(15,15,14,0.06); margin-top: 1.5rem; padding-top: 1.5rem;">
+            <ul class="space-y-2">
+              {p.incluye.map(item => (
+                <li class="flex items-start gap-2">
+                  <Icon name="check" size={16} class="" />
+                  <span class="body-text">{item}</span>
+                </li>
+              ))}
+            </ul>
+            <ul class="space-y-1.5" style="margin-top: 1rem;">
+              {p.noIncluye.map(item => (
+                <li class="flex items-start gap-2">
+                  <span class="mono-sm" style="color: rgba(15,15,14,0.50); flex-shrink: 0;">—</span>
+                  <span class="text-sm" style="color: rgba(15,15,14,0.50);">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <a
+            href={waLink(p.ctaWaMessage)}
+            target="_blank"
+            rel="noopener"
+            class="btn-secondary mt-auto"
+            style="margin-top: 1.5rem;"
+          >
+            <span>{p.ctaLabel}</span>
+          </a>
+        </article>
+      ))}
+    </div>
+
+    <div class="flex flex-col items-center text-center" style="margin-top: 2.5rem;">
+      <p class="mono-base" data-animate style="color: rgba(15,15,14,0.70);">
+        Todos los precios en MXN con MSI a 3, 6 y 12 meses. CFDI deducible en tu ISR. Sin anualidades.
+      </p>
+      <a href="#proceso" class="btn-tertiary" data-animate data-delay="1" style="margin-top: 1rem;">
+        <span>¿Necesitas algo a medida? Platicamos en 15 min, sin compromiso</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
