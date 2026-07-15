@@ -9,8 +9,8 @@ interface Props {
 }
 
 const {
-  title = `Agencia de desarrollo web para PyMEs en México | ${site.name}`,
-  description = 'Sitios web y apps para PyMEs mexicanas. Precios en MXN, CFDI incluido, primera semana sin costo. Escríbenos por WhatsApp.',
+  title = `Sitios web para tu negocio | ${site.name}`,
+  description = 'Diseño, desarrollo y administración de sitios web rápidos y modernos para tu negocio. Planes desde $4,500 MXN. Hablemos de tu proyecto.',
 } = Astro.props;
 
 const organizationJsonLd = {
@@ -18,7 +18,7 @@ const organizationJsonLd = {
   '@type': 'Organization',
   name: site.name,
   url: site.url,
-  description: 'Agencia de desarrollo web para PyMEs en México.',
+  description: 'Diseño y desarrollo web para negocios en México.',
   areaServed: 'MX',
   knowsLanguage: 'es-MX',
 };
@@ -64,8 +64,8 @@ const faqPageJsonLd = {
   <meta name="theme-color" content="#FAFAF7" />
   <link rel="canonical" href={site.url} />
 
-  <meta property="og:title" content="Tu PyME en internet, sin pelear con el SAT ni con tu agencia." />
-  <meta property="og:description" content="Tienda online, sitio corporativo o app. Desde $18,000 MXN, lista en 4 semanas, con CFDI y soporte en español." />
+  <meta property="og:title" content="Tu negocio merece una página web que inspire confianza desde el primer clic." />
+  <meta property="og:description" content="Diseño, desarrollo y administración de sitios web rápidos, modernos y pensados para ayudarte a conseguir más clientes. Planes desde $4,500 MXN." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content={site.url} />
   <meta property="og:locale" content="es_MX" />
@@ -75,8 +75,8 @@ const faqPageJsonLd = {
   <meta property="og:image:height" content="630" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Tu PyME en internet, sin pelear con el SAT ni con tu agencia." />
-  <meta name="twitter:description" content="Tienda online, sitio corporativo o app. Desde $18,000 MXN, lista en 4 semanas, con CFDI y soporte en español." />
+  <meta name="twitter:title" content="Tu negocio merece una página web que inspire confianza desde el primer clic." />
+  <meta name="twitter:description" content="Diseño, desarrollo y administración de sitios web rápidos, modernos y pensados para ayudarte a conseguir más clientes. Planes desde $4,500 MXN." />
   <meta name="twitter:image" content={site.ogImage} />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />

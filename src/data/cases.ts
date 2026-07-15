@@ -46,9 +46,9 @@ export const cases: PyMECase[] = [
     ownerInitials: 'JV',
     business: 'Óptica Mirador',
     location: 'Centro, Puebla',
-    metric: 'RFC CONFIGURADO, FACTURA SOLO DESDE EL DÍA 1',
+    metric: 'TIENDA EN LÍNEA, VENTAS X2 EN 4 MESES',
     vertical: 'retail',
-    service: 'Tienda online + CFDI 4.0',
+    service: 'Tienda online + catálogo',
   },
   {
     slug: 'yoga-prana',

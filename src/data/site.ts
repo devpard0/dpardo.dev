@@ -5,10 +5,7 @@ export const site = {
   phoneTel: '+525512345678',
   whatsappNumber: '5215512345678',
   email: 'hola@dpardo.dev',
-  city: 'Ciudad de México',
-  rfc: 'XXX010101XXX',
-  satRegistro: 'XXXXX',
-  pacPartner: 'Folio',
+  city: 'Guadalajara, Jal',
   googleRating: '4.9',
   googleReviews: '87',
   ogImage: 'https://dpardo.dev/og-image.png',
@@ -19,9 +16,8 @@ export function waLink(message: string): string {
 }
 
 export const navLinks = [
-  { label: 'Servicios', href: '#servicios' },
+  { label: 'Soluciones', href: '#servicios' },
   { label: 'Proceso', href: '#proceso' },
   { label: 'Portafolio', href: '#portafolio' },
-  { label: 'Precios', href: '#servicios' },
   { label: 'FAQ', href: '#faq' },
 ];

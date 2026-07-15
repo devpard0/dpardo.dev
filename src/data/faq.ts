@@ -13,10 +13,6 @@ export const faqBlocks: FAQBlock[] = [
     category: 'DINERO',
     items: [
       {
-        question: '¿Puedo deducir el sitio en mi ISR?',
-        answer: 'Sí. Emitimos CFDI 4.0 a nombre de tu negocio o persona física con actividad empresarial. Lo presentas en tu declaración anual como gasto deducible. Si tu contador tiene dudas, lo platicamos con él.',
-      },
-      {
         question: '¿Puedo pagar a meses sin intereses?',
         answer: 'Sí, con tarjeta de crédito a 3, 6 o 12 MSI. También aceptamos transferencia SPEI y depósito en banca. El precio es el mismo en todos los casos: no te cobramos extra por MSI.',
       },
@@ -31,6 +27,10 @@ export const faqBlocks: FAQBlock[] = [
       {
         question: '¿Por qué publican precios si otras agencias no?',
         answer: 'Porque tu tiempo vale. Saber si puedes pagar antes de hablar con un vendedor es respeto. Las agencias que esconden precios lo hacen para subirte el ticket en la llamada. Nosotros no.',
+      },
+      {
+        question: '¿El mantenimiento es obligatorio?',
+        answer: 'No. El mantenimiento mensual es opcional y cancelable cuando quieras. Lo recomendamos para mantener tu sitio seguro, actualizado y con soporte, pero tú decides.',
       },
     ],
   },
@@ -51,7 +51,7 @@ export const faqBlocks: FAQBlock[] = [
       },
       {
         question: '¿Hay contrato mes a mes o anualidad?',
-        answer: 'Mes a mes para mantenimiento (Plan Cuidado y Plan Crecer). Proyecto cerrado se paga por hitos: 30 % al inicio, 40 % al diseño aprobado, 30 % al lanzamiento. Cero anualidades.',
+        answer: 'Mes a mes para mantenimiento. Proyecto cerrado se paga por hitos: 30 % al inicio, 40 % al diseño aprobado, 30 % al lanzamiento. Cero anualidades.',
       },
     ],
   },
@@ -59,16 +59,20 @@ export const faqBlocks: FAQBlock[] = [
     category: 'TÉCNICO',
     items: [
       {
-        question: '¿Mi web va a facturar CFDI automáticamente?',
-        answer: 'Sí, si contratas ese módulo. Tu tienda emite CFDI por cada venta al cliente final y lo manda al SAT sin que tú toques el portal. Tú solo descargas tu reporte mensual para tu contador.',
+        question: '¿Puedo recibir pedidos y citas por WhatsApp?',
+        answer: 'Sí. Integramos WhatsApp Business para que los clientes te escriban y el sistema tome el pedido o la cita, lo guarde y te lo mande. Si no puedes responder en el momento, un asistente responde por ti con tu información.',
       },
       {
-        question: '¿Puedo recibir pedidos por WhatsApp?',
-        answer: 'Sí. Integramos WhatsApp Business para que los clientes te escriban y el sistema tome el pedido, lo guarde y te lo mande. Si no puedes responder en el momento, un asistente con IA responde por ti con tu tarifa y tus tiempos.',
+        question: '¿Necesito saber de tecnología para administrarlo?',
+        answer: 'No. Te damos una capacitación de 1 hora y un panel simple. Si sabes usar WhatsApp, sabes usar tu sitio. Para cambios mayores, está el mantenimiento mensual.',
       },
       {
-        question: '¿Necesito saber de tecnología para administrarla?',
-        answer: 'No. Te damos una capacitación de 1 hora y un panel simple. Si sabes usar WhatsApp, sabes usar tu sitio. Para cambios mayores, está el Plan Cuidado.',
+        question: '¿Quién se encarga del hosting y el dominio?',
+        answer: 'Nosotros. Administramos el servidor, la seguridad, los respaldos y la renovación del dominio. Tú no tocas nada del lado técnico a menos que quieras.',
+      },
+      {
+        question: '¿Mi sitio va a verse bien en celular?',
+        answer: 'Sí, siempre. Todos los planes incluyen diseño responsive: tu sitio se verá perfecto desde cualquier dispositivo, celular, tablet o computadora.',
       },
     ],
   },

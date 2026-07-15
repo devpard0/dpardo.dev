@@ -4,12 +4,14 @@ import { waLink } from '../../data/site.ts';
 
 const footerColumns = [
   {
-    title: 'Productos',
+    title: 'Soluciones',
     links: [
-      { label: 'Tienda online', href: '#servicios' },
-      { label: 'Sitio corporativo', href: '#servicios' },
-      { label: 'App de reservaciones', href: '#servicios' },
-      { label: 'A medida', href: '#servicios' },
+      { label: 'Diseño Web', href: '#servicios' },
+      { label: 'Hosting Administrado', href: '#servicios' },
+      { label: 'Mantenimiento', href: '#servicios' },
+      { label: 'SEO', href: '#servicios' },
+      { label: 'Correos Empresariales', href: '#servicios' },
+      { label: 'Desarrollo a Medida', href: '#servicios' },
     ],
   },
   {
@@ -24,10 +26,10 @@ const footerColumns = [
   {
     title: 'Recursos',
     links: [
-      { label: 'Calculadora', href: '#cta' },
-      { label: 'Blog PyME', href: '/blog' },
-      { label: 'Plantillas gratis', href: '/plantillas' },
-      { label: 'Cómo deducir tu web en tu ISR', href: '/como-deducir-tu-web' },
+      { label: 'Plan Primer Paso', href: '#servicios' },
+      { label: 'Plan Presencia', href: '#servicios' },
+      { label: 'Plan Impulso', href: '#servicios' },
+      { label: 'Plan Sin Límites', href: '#servicios' },
     ],
   },
   {
@@ -36,7 +38,7 @@ const footerColumns = [
       { label: 'WhatsApp', href: waLink('Hola, quiero más información.'), external: true },
       { label: site.phone, href: `tel:${site.phoneTel}` },
       { label: site.email, href: `mailto:${site.email}` },
-      { label: `Oficina: ${site.city}`, href: '#' },
+      { label: site.city },
     ],
   },
 ];
@@ -67,10 +69,10 @@ const footerColumns = [
       ))}
     </div>
     <div style="margin-top: 3rem;">
-      <p class="h3-card" style="font-size: 1.5rem;">Hecho en México, para PyMEs mexicanas.</p>
+      <p class="h3-card" style="font-size: 1.5rem;">Hecho en México, para negocios mexicanos.</p>
     </div>
     <div class="mono-sm" style="margin-top: 1.5rem; color: rgba(15,15,14,0.50); font-family: var(--font-mono); font-size: 0.8125rem;">
-      <p>RFC: {site.rfc} · CFDI 4.0 · SAT registro {site.satRegistro} · PAC partner: {site.pacPartner}</p>
+      <p>Soporte de lunes a viernes, 9 a 19h · Respuesta por WhatsApp en menos de 15 min</p>
     </div>
     <div style="margin-top: 1rem;">
       <p class="text-sm" style="color: rgba(15,15,14,0.50);">

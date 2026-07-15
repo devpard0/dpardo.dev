@@ -6,33 +6,72 @@ export interface Benefit {
 
 export const benefits: Benefit[] = [
   {
-    iconName: 'tag-mxn',
-    title: 'Precio público en MXN',
-    description: 'Sabes cuánto cuesta antes de hablar con nadie. Si no te alcanza, te lo decimos en la calculadora, no en una llamada incómoda.',
+    iconName: 'star',
+    title: 'Inspiras confianza',
+    description: 'Un sitio profesional hace que tus clientes confíen en ti desde el primer clic y se decidan a contactarte.',
   },
   {
-    iconName: 'clock-check',
-    title: 'Tiempo garantizado',
-    description: 'Tu tienda en 4 semanas. Si no entregamos en el plazo, te devolvemos el 20 %. Está en el contrato, no en el copy de la web.',
+    iconName: 'search',
+    title: 'Apareces en Google',
+    description: 'Dejamos tu sitio listo para que Google pueda encontrarlo. Que tus clientes te busquen y te hallen.',
   },
   {
-    iconName: 'cfdi-doc',
-    title: 'CFDI y SAT incluidos',
-    description: 'Tu web factura electrónicamente sin que tú toques el portal del SAT. El PAC y los trámites los resolvemos nosotros.',
+    iconName: 'monitor',
+    title: 'Te ven desde cualquier dispositivo',
+    description: 'Tu sitio se verá perfecto en celular, tablet y computadora. Donde esté tu cliente, ahí estás tú.',
+  },
+  {
+    iconName: 'zap',
+    title: 'Cargas en segundos',
+    description: 'Sitios rápidos que no hacen esperar a tus clientes. Nadie se queda en una página que no carga.',
   },
   {
     iconName: 'chat-bubble',
-    title: 'WhatsApp como canal',
-    description: 'Reservaciones, pedidos y soporte por WhatsApp, no por formulario. Tu cliente ya lo usa, no le pidas que aprenda otro.',
+    title: 'Más clientes te contactan',
+    description: 'Formulario y WhatsApp para que te escriban fácil. Conviertes visitas en contactos sin fricción.',
   },
   {
-    iconName: 'shield-pulse',
-    title: 'Mantenimiento post-launch',
-    description: 'Plan Cuidado desde $1,500 MXN al mes. Hosting, 2 horas de cambios, monitoreo y soporte por WhatsApp. Opcional y cancelable.',
+    iconName: 'rocket',
+    title: 'Tu sitio crece contigo',
+    description: 'Empezamos con lo que necesitas hoy y escalamos cuando tu negocio lo pida. De tu primera página a un sistema a medida.',
+  },
+];
+
+export interface WhyMePoint {
+  iconName: string;
+  title: string;
+  description: string;
+}
+
+export const whyMePoints: WhyMePoint[] = [
+  {
+    iconName: 'users',
+    title: 'Atención directa',
+    description: 'Hablas con la persona que diseña y desarrolla tu sitio, no con un vendedor ni un bot.',
   },
   {
-    iconName: 'card-msi',
-    title: 'Facturación deducible + MSI',
-    description: 'Paga a 3, 6 o 12 meses con tarjeta. Te emitimos CFDI para que deduzcas el proyecto en tu declaración anual de ISR.',
+    iconName: 'palette',
+    title: 'Nada de plantillas recicladas',
+    description: 'Tu sitio se diseña a medida para tu negocio. No se parece al de otros cien.',
+  },
+  {
+    iconName: 'zap',
+    title: 'Sitios rápidos',
+    description: 'Páginas que cargan en segundos. Tus clientes no se van antes de verlas.',
+  },
+  {
+    iconName: 'server',
+    title: 'Yo administro hosting, dominio y seguridad',
+    description: 'Tú no te preocupas por el lado técnico. Yo me encargo del servidor, los respaldos y la seguridad.',
+  },
+  {
+    iconName: 'heart',
+    title: 'Soporte cercano',
+    description: 'Respuesta por WhatsApp, no formularios ni "te contactamos en 24 horas".',
+  },
+  {
+    iconName: 'rocket',
+    title: 'Soluciones pensadas para hacer crecer tu negocio',
+    description: 'Cada plan es un paso en el crecimiento de tu negocio. Avanzas cuando estás listo, no cuando te lo imponen.',
   },
 ];

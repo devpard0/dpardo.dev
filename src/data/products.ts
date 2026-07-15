@@ -1,73 +1,110 @@
-export interface Product {
+export interface Plan {
+  emoji: string;
   eyebrow: string;
   name: string;
   price: string;
-  plazo: string;
+  description: string;
   incluye: string[];
-  noIncluye: string[];
+  mantenimiento?: string;
+  para?: string[];
   ctaLabel: string;
   ctaWaMessage: string;
+  isCustom?: boolean;
 }
 
-export const products: Product[] = [
+export const plans: Plan[] = [
   {
-    eyebrow: 'TIENDA ONLINE',
-    name: 'Tienda online',
-    price: 'Desde $18,000 MXN',
-    plazo: 'Lista en 4 semanas',
+    emoji: '🌱',
+    eyebrow: 'ETAPA 1',
+    name: 'Primer Paso',
+    price: 'Desde $4,500 MXN',
+    description: 'Ideal para quien apenas comienza.',
     incluye: [
-      'Diseño a medida, sin plantilla',
-      'Hosting y dominio el primer año',
-      'CFDI 4.0 configurado',
-      'WhatsApp Business integrado',
-      'Capacitación de 1 hora',
+      'Landing page hecha a medida para tu negocio',
+      'Tu dominio registrado y configurado',
+      'Nosotros administramos el servidor, la seguridad y los respaldos',
+      'Conexión segura con certificado SSL',
+      'Botón de WhatsApp para que te escriban directo',
+      'Mapa de Google con tu ubicación',
+      'Formulario de contacto que llega a tu correo',
+      'Tu sitio se verá perfecto desde cualquier dispositivo',
+      'Sitio rápido que carga en segundos',
+      'Dejamos tu sitio listo para que Google pueda encontrarlo',
     ],
-    noIncluye: [
-      'Mantenimiento mensual (Plan Cuidado aparte)',
-      'Pauta en redes sociales',
-      'Fotografía profesional del producto',
-    ],
-    ctaLabel: 'Empezar esta tienda',
-    ctaWaMessage: 'Hola, me interesa el paquete Tienda online. ¿Me dan detalles?',
+    mantenimiento: 'Mantenimiento: $250/mes',
+    ctaLabel: 'Quiero este plan',
+    ctaWaMessage: 'Hola, me interesa el plan Primer Paso. ¿Me dan detalles?',
   },
   {
-    eyebrow: 'SITIO CORPORATIVO',
-    name: 'Sitio corporativo',
-    price: 'Desde $12,000 MXN',
-    plazo: 'Lista en 3 semanas',
+    emoji: '🚪',
+    eyebrow: 'ETAPA 2',
+    name: 'Presencia',
+    price: 'Desde $8,900 MXN',
+    description: 'Para negocios que ya tienen clientes y quieren verse profesionales.',
     incluye: [
-      'Diseño a medida, sin plantilla',
-      'Hosting y dominio el primer año',
-      'CFDI 4.0 configurado',
-      'Formulario de contacto + WhatsApp',
-      'Capacitación de 1 hora',
+      'Todo lo del plan Primer Paso, más:',
+      'Hasta 6 páginas para contar todo lo que ofreces',
+      'Blog para publicar noticias y novedades',
+      'Galería de imágenes de tu trabajo',
+      'Google Analytics para ver quién te visita',
+      'Search Console para que Google te indexe',
+      'Optimización inicial para buscadores',
+      'Enlaces a tus redes sociales',
     ],
-    noIncluye: [
-      'Mantenimiento mensual (Plan Cuidado aparte)',
-      'Blog o noticias',
-      'Sistema de reservaciones',
-    ],
-    ctaLabel: 'Empezar este sitio',
-    ctaWaMessage: 'Hola, me interesa el paquete Sitio corporativo. ¿Me dan detalles?',
+    mantenimiento: 'Mantenimiento: $450/mes',
+    ctaLabel: 'Quiero este plan',
+    ctaWaMessage: 'Hola, me interesa el plan Presencia. ¿Me dan detalles?',
   },
   {
-    eyebrow: 'APP A MEDIDA',
-    name: 'App de reservaciones o pedidos',
-    price: 'Desde $35,000 MXN',
-    plazo: 'Lista en 6 semanas',
+    emoji: '🚀',
+    eyebrow: 'ETAPA 3',
+    name: 'Impulso',
+    price: 'Desde $14,900 MXN',
+    description: 'Para negocios que quieren que su sitio también trabaje.',
     incluye: [
-      'Diseño a medida, sin plantilla',
-      'Hosting y dominio el primer año',
-      'CFDI 4.0 configurado',
-      'WhatsApp Business + calendario',
-      'Capacitación de 1 hora',
+      'Sistema de reservaciones o citas en línea',
+      'Catálogo de tus productos o servicios',
+      'Panel administrativo para que actualices tu contenido',
+      'Correos con tu dominio (nombre@tunegocio.com)',
+      'Integraciones con las herramientas que ya usas',
+      'Optimización avanzada para buscadores',
     ],
-    noIncluye: [
-      'Mantenimiento mensual (Plan Cuidado aparte)',
-      'App nativa iOS/Android',
-      'Integración con sistema de inventario externo',
-    ],
-    ctaLabel: 'Empezar esta app',
-    ctaWaMessage: 'Hola, me interesa el paquete App de reservaciones. ¿Me dan detalles?',
+    mantenimiento: 'Mantenimiento: $700/mes',
+    ctaLabel: 'Quiero este plan',
+    ctaWaMessage: 'Hola, me interesa el plan Impulso. ¿Me dan detalles?',
   },
+  {
+    emoji: '🛠',
+    eyebrow: 'A MEDIDA',
+    name: 'Sin Límites',
+    price: 'Cotización personalizada',
+    description: 'Para proyectos que ya no caben en un plan.',
+    para: [
+      'Sistemas',
+      'Dashboards',
+      'APIs',
+      'Automatizaciones',
+      'Inventarios',
+      'Plataformas a medida',
+    ],
+    ctaLabel: 'Hablemos de tu proyecto',
+    ctaWaMessage: 'Hola, tengo un proyecto a medida y quiero una cotización.',
+    isCustom: true,
+  },
+];
+
+export interface AddonService {
+  name: string;
+  price: string;
+}
+
+export const addonServices: AddonService[] = [
+  { name: 'Página adicional', price: 'Desde $700' },
+  { name: 'Correo empresarial', price: 'Desde $120/usuario' },
+  { name: 'Blog', price: 'Desde $2,000' },
+  { name: 'Catálogo', price: 'Desde $3,500' },
+  { name: 'Reservaciones', price: 'Desde $4,000' },
+  { name: 'Tienda en línea', price: 'Desde $10,000' },
+  { name: 'Google Business Profile', price: 'Desde $1,000' },
+  { name: 'SEO mensual', price: 'Desde $2,000' },
 ];

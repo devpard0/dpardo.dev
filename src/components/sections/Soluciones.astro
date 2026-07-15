@@ -1,0 +1,103 @@
+---
+import { plans, addonServices } from '../../data/products.ts';
+import { waLink } from '../../data/site.ts';
+import Icon from '../shared/Icon.astro';
+---
+
+<section id="servicios" aria-label="Soluciones y precios" class="section">
+  <div class="container-content">
+    <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+      <p class="eyebrow" data-animate>SOLUCIONES PARA TU NEGOCIO</p>
+      <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+        Elige cómo quieres comenzar.
+      </h2>
+      <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
+        Cuatro etapas para que tu negocio crezca en internet. Identifica dónde estás hoy y avanza al siguiente paso cuando estés listo.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" style="margin-top: 3rem;">
+      {plans.map((p, i) => (
+        <article class="card card-product flex flex-col" data-animate data-delay={String(Math.min(i + 1, 6))} style="padding: 2rem;">
+          <span aria-hidden="true" style="font-size: 2rem; line-height: 1;">{p.emoji}</span>
+          <p class="eyebrow" style="margin-top: 0.75rem;">{p.eyebrow}</p>
+          <h3 class="h3-card" style="margin-top: 0.25rem; font-size: 1.5rem;">{p.name}</h3>
+          <p class={p.isCustom ? 'mono-lg' : 'mono-xl'} style="margin-top: 0.5rem; color: var(--color-ink);">{p.price}</p>
+          <p class="body-text" style="margin-top: 0.5rem;">{p.description}</p>
+
+          <div style="border-top: 1px solid rgba(15,15,14,0.06); margin-top: 1.25rem; padding-top: 1.25rem;">
+            {p.incluye && (
+              <ul class="space-y-2.5">
+                {p.incluye.map(item => {
+                  const isLabel = item.startsWith('Todo lo del');
+                  return isLabel ? (
+                    <li class="mono-sm" style="color: var(--color-accent); text-transform: none; font-size: 0.8125rem;">{item}</li>
+                  ) : (
+                    <li class="flex items-start gap-2">
+                      <Icon name="check" size={16} class="" />
+                      <span class="body-text" style="font-size: 0.875rem;">{item}</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+            {p.para && (
+              <ul class="space-y-2.5">
+                {p.para.map(item => (
+                  <li class="flex items-start gap-2">
+                    <Icon name="check" size={16} class="" />
+                    <span class="body-text" style="font-size: 0.875rem;">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {p.mantenimiento && (
+              <p class="mono-sm" style="margin-top: 1rem; color: rgba(15,15,14,0.60);">{p.mantenimiento}</p>
+            )}
+          </div>
+
+          <a
+            href={waLink(p.ctaWaMessage)}
+            target="_blank"
+            rel="noopener"
+            class="btn-secondary mt-auto"
+            style="margin-top: 1.5rem; width: 100%;"
+          >
+            <span>{p.ctaLabel}</span>
+          </a>
+        </article>
+      ))}
+    </div>
+
+    <div class="flex flex-col items-center text-center" style="margin-top: 2.5rem;">
+      <p class="mono-base" data-animate style="color: rgba(15,15,14,0.70);">
+        Todos los precios en MXN. Sin anualidades. Mantenimiento opcional y cancelable cuando quieras.
+      </p>
+      <a href={waLink('Hola, no sé qué plan me conviene. ¿Me ayudan?')} target="_blank" rel="noopener" class="btn-tertiary" data-animate data-delay="1" style="margin-top: 1rem;">
+        <span>¿No sabes qué plan te conviene? Hablemos en 15 min, sin compromiso</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div style="margin-top: 4rem;">
+      <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+        <p class="eyebrow" data-animate>SERVICIOS ADICIONALES</p>
+        <h3 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem; font-size: clamp(1.5rem, 1rem + 2vw, 2.25rem);">
+          ¿Necesitas algo extra? Precios claros.
+        </h3>
+        <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
+          Agrega lo que tu negocio necesite, cuando lo necesite. Sin sorpresas.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12" style="margin-top: 2rem; border-top: 1px solid rgba(15,15,14,0.10);" data-animate data-delay="3">
+        {addonServices.map(s => (
+          <div class="flex items-center justify-between" style="padding: 1rem 0; border-bottom: 1px solid rgba(15,15,14,0.06);">
+            <span class="body-text" style="color: var(--color-ink); font-weight: 500;">{s.name}</span>
+            <span class="mono-base" style="color: var(--color-accent);">{s.price}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
