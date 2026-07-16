@@ -1,11 +1,11 @@
 ---
-import { plans, addonServices } from '../../data/products.ts';
+import { plans, addonServices, featureMatrix } from '../../data/products.ts';
 import { waLink } from '../../data/site.ts';
 import Icon from '../shared/Icon.astro';
 ---
 
-<section id="servicios" aria-label="Soluciones y precios" class="section">
-  <div class="container-content">
+<section id="soluciones" aria-label="Soluciones y precios" class="section" style="overflow: hidden;">
+  <div style="width: 100%; max-width: 96rem; margin-inline: auto; padding-inline: 2rem;">
     <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
       <p class="eyebrow" data-animate>SOLUCIONES PARA TU NEGOCIO</p>
       <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
@@ -16,52 +16,77 @@ import Icon from '../shared/Icon.astro';
       </p>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" style="margin-top: 3rem;">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" style="margin-top: 3rem;" data-animate data-delay="2">
       {plans.map((p, i) => (
-        <article class="card card-product flex flex-col" data-animate data-delay={String(Math.min(i + 1, 6))} style="padding: 2rem;">
-          <span aria-hidden="true" style="font-size: 2rem; line-height: 1;">{p.emoji}</span>
-          <p class="eyebrow" style="margin-top: 0.75rem;">{p.eyebrow}</p>
-          <h3 class="h3-card" style="margin-top: 0.25rem; font-size: 1.5rem;">{p.name}</h3>
-          <p class={p.isCustom ? 'mono-lg' : 'mono-xl'} style="margin-top: 0.5rem; color: var(--color-ink);">{p.price}</p>
-          <p class="body-text" style="margin-top: 0.5rem;">{p.description}</p>
+        <article
+          class="flex flex-col"
+          style={`
+            border: 1px solid rgba(15,15,14,0.08);
+            border-radius: 14px;
+            padding: 2rem 1.5rem;
+            background-color: ${i === 1 ? 'var(--color-bg-elevated)' : 'transparent'};
+            box-shadow: ${i === 1 ? '0 4px 20px rgba(15,15,14,0.06)' : 'none'};
+            transition: border-color 200ms cubic-bezier(0.22,1,0.36,1),
+                        box-shadow 200ms cubic-bezier(0.22,1,0.36,1);
+          `}
+        >
+          <span class="eyebrow" style="color: var(--color-accent);">{p.eyebrow}</span>
+          {p.isCustom ? (
+            <h3 class="h3-card" style="margin-top: 0.25rem; font-size: 1.5rem;">{p.name}</h3>
+          ) : (
+            <h3 class="h3-card" style="margin-top: 0.25rem; font-size: 1.5rem;">{p.name}</h3>
+          )}
 
-          <div style="border-top: 1px solid rgba(15,15,14,0.06); margin-top: 1.25rem; padding-top: 1.25rem;">
-            {p.incluye && (
-              <ul class="space-y-2.5">
-                {p.incluye.map(item => {
-                  const isLabel = item.startsWith('Todo lo del');
-                  return isLabel ? (
-                    <li class="mono-sm" style="color: var(--color-accent); text-transform: none; font-size: 0.8125rem;">{item}</li>
-                  ) : (
-                    <li class="flex items-start gap-2">
-                      <Icon name="check" size={16} class="" />
-                      <span class="body-text" style="font-size: 0.875rem;">{item}</span>
-                    </li>
-                  );
-                })}
-              </ul>
+          <div style="margin-top: 0.75rem;">
+            <span class="mono-xl" style="font-size: clamp(1.5rem, 1rem + 1.5vw, 2rem); color: var(--color-ink);">
+              {p.price}
+            </span>
+            {!p.isCustom && (
+              <span class="mono-sm" style="display: block; margin-top: 0.125rem; color: rgba(15,15,14,0.50);">
+                Pago único · Precio neto
+              </span>
             )}
-            {p.para && (
-              <ul class="space-y-2.5">
-                {p.para.map(item => (
-                  <li class="flex items-start gap-2">
-                    <Icon name="check" size={16} class="" />
-                    <span class="body-text" style="font-size: 0.875rem;">{item}</span>
+          </div>
+
+          <p class="body-text" style="margin-top: 1rem; font-size: 0.9375rem;">{p.description}</p>
+
+          <div style="margin-top: 1.25rem; border-top: 1px solid rgba(15,15,14,0.06); padding-top: 1.25rem;">
+            {p.highlights && (
+              <ul class="space-y-2">
+                {p.highlights.map(item => (
+                  <li class="flex items-start gap-2.5" style="font-size: 0.875rem; line-height: 1.5;">
+                    <Icon name="check" size={14} class="" style="color: var(--color-accent); flex-shrink: 0; margin-top: 0.2em;" />
+                    <span style="color: var(--color-ink);">{item}</span>
                   </li>
                 ))}
               </ul>
             )}
-            {p.mantenimiento && (
-              <p class="mono-sm" style="margin-top: 1rem; color: rgba(15,15,14,0.60);">{p.mantenimiento}</p>
+            {p.para && (
+              <ul class="space-y-2">
+                {p.para.map(item => (
+                  <li class="flex items-start gap-2.5" style="font-size: 0.875rem; line-height: 1.5;">
+                    <Icon name="check" size={14} class="" style="color: var(--color-accent); flex-shrink: 0; margin-top: 0.2em;" />
+                    <span style="color: var(--color-ink);">{item}</span>
+                  </li>
+                ))}
+              </ul>
             )}
           </div>
+
+          <div class="flex-1" />
+
+          {p.mantenimiento && (
+            <p class="mono-sm" style="margin-top: 1rem; margin-bottom: 0.125rem; color: rgba(15,15,14,0.45); font-size: 0.6875rem;">
+              {p.mantenimiento}
+            </p>
+          )}
 
           <a
             href={waLink(p.ctaWaMessage)}
             target="_blank"
             rel="noopener"
-            class="btn-secondary mt-auto"
-            style="margin-top: 1.5rem; width: 100%;"
+            class={i === 1 ? 'btn-accent' : 'btn-accent-secondary'}
+            style="margin-top: 1.25rem; width: 100%; text-align: center;"
           >
             <span>{p.ctaLabel}</span>
           </a>
@@ -69,35 +94,85 @@ import Icon from '../shared/Icon.astro';
       ))}
     </div>
 
-    <div class="flex flex-col items-center text-center" style="margin-top: 2.5rem;">
-      <p class="mono-base" data-animate style="color: rgba(15,15,14,0.70);">
-        Todos los precios en MXN. Sin anualidades. Mantenimiento opcional y cancelable cuando quieras.
+    <div class="flex flex-col items-center text-center" style="margin-top: 2rem;">
+      <p class="mono-sm" data-animate style="color: rgba(15,15,14,0.60);">
+        Todos los precios en MXN. Pago único por el desarrollo. Mantenimiento opcional, cancelable cuando quieras.
       </p>
-      <a href={waLink('Hola, no sé qué plan me conviene. ¿Me ayudan?')} target="_blank" rel="noopener" class="btn-tertiary" data-animate data-delay="1" style="margin-top: 1rem;">
-        <span>¿No sabes qué plan te conviene? Hablemos en 15 min, sin compromiso</span>
+      <a href={waLink('Hola, no sé qué plan me conviene. ¿Me ayudan?')} target="_blank" rel="noopener" class="btn-tertiary" data-animate data-delay="1" style="margin-top: 0.75rem;">
+        <span>¿No sabes qué plan te conviene? Hablemos sin compromiso</span>
         <span class="arrow">→</span>
       </a>
     </div>
+  </div>
 
-    <div style="margin-top: 4rem;">
-      <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
-        <p class="eyebrow" data-animate>SERVICIOS ADICIONALES</p>
-        <h3 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem; font-size: clamp(1.5rem, 1rem + 2vw, 2.25rem);">
-          ¿Necesitas algo extra? Precios claros.
-        </h3>
-        <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
-          Agrega lo que tu negocio necesite, cuando lo necesite. Sin sorpresas.
-        </p>
-      </div>
+  <!-- Feature comparison table -->
+  <div class="container-content" style="margin-top: 5rem;" data-animate>
+    <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+      <p class="eyebrow">COMPARATIVA COMPLETA</p>
+      <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+        Todo lo que incluye cada plan, de un vistazo.
+      </h2>
+    </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12" style="margin-top: 2rem; border-top: 1px solid rgba(15,15,14,0.10);" data-animate data-delay="3">
-        {addonServices.map(s => (
-          <div class="flex items-center justify-between" style="padding: 1rem 0; border-bottom: 1px solid rgba(15,15,14,0.06);">
-            <span class="body-text" style="color: var(--color-ink); font-weight: 500;">{s.name}</span>
-            <span class="mono-base" style="color: var(--color-accent);">{s.price}</span>
-          </div>
-        ))}
-      </div>
+    <div style="margin-top: 2.5rem; overflow-x: auto;" data-animate data-delay="2">
+      <table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 0.875rem;">
+        <thead>
+          <tr>
+            <th style="text-align: left; padding: 0.875rem 1rem; font-family: var(--font-mono); font-weight: 500; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: rgba(15,15,14,0.50); border-bottom: 2px solid rgba(15,15,14,0.08);">
+              Característica
+            </th>
+            {plans.map(p => (
+              <th style="text-align: center; padding: 0.875rem 0.75rem; font-family: var(--font-mono); font-weight: 500; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-ink); border-bottom: 2px solid rgba(15,15,14,0.08);">
+                {p.name}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {featureMatrix.map((row, i) => (
+            <tr style="transition: background-color 150ms ease;">
+              <td style="padding: 0.75rem 1rem; border-bottom: 1px solid rgba(15,15,14,0.04); color: var(--color-ink); font-weight: 450; vertical-align: middle;">
+                {row.feature}
+              </td>
+              {[row.free, row.basic, row.business, row.enterprise].map(val => (
+                <td style="text-align: center; padding: 0.75rem 0.75rem; border-bottom: 1px solid rgba(15,15,14,0.04); color: rgba(15,15,14,0.50); font-size: 0.8125rem; vertical-align: middle;">
+                  {val === true ? (
+                    <span style="display: inline-flex; align-items: center; justify-content: center; vertical-align: middle;">
+                      <Icon name="check" size={16} class="" style="color: var(--color-accent);" />
+                    </span>
+                  ) : val === false ? (
+                    <span style="color: rgba(15,15,14,0.20); vertical-align: middle;">—</span>
+                  ) : (
+                    <span style="vertical-align: middle;">{val}</span>
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Addon services -->
+  <div class="container-content" style="margin-top: 5rem;">
+    <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+      <p class="eyebrow" data-animate>SERVICIOS ADICIONALES</p>
+      <h3 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem; font-size: clamp(1.5rem, 1rem + 2vw, 2.25rem);">
+        Agrega lo que necesites, cuando lo necesites.
+      </h3>
+      <p class="subhead" data-animate data-delay="2" style="margin-top: 1rem;">
+        Precios claros. Sin sorpresas.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12" style="margin-top: 2rem; border-top: 1px solid rgba(15,15,14,0.10);" data-animate data-delay="3">
+      {addonServices.map(s => (
+        <div class="flex items-center justify-between" style="padding: 1rem 0; border-bottom: 1px solid rgba(15,15,14,0.06);">
+          <span class="body-text" style="color: var(--color-ink); font-weight: 500;">{s.name}</span>
+          <span class="mono-base" style="color: var(--color-accent);">{s.price}</span>
+        </div>
+      ))}
     </div>
   </div>
 </section>

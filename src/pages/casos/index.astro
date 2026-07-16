@@ -1,0 +1,81 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/shared/Header.astro';
+import Footer from '../../components/shared/Footer.astro';
+import FloatingWhatsApp from '../../components/shared/FloatingWhatsApp.astro';
+import Icon from '../../components/shared/Icon.astro';
+import { cases, verticalFilters } from '../../data/cases.ts';
+---
+
+<Layout title="Casos reales | dpardo.dev" description="Conoce los negocios reales que han transformado su presencia digital con dpardo.dev. Resultados medibles, dueños reales.">
+  <Header />
+  <main>
+    <section id="casos" aria-label="Casos reales" style="padding-block: clamp(5rem, 10vw, 8rem);">
+      <div style="width: 100%; max-width: 96rem; margin-inline: auto; padding-inline: 2rem;">
+        <div class="flex flex-col items-center text-center" style="max-width: 42.5rem; margin-inline: auto;">
+          <p class="eyebrow" data-animate>CASOS REALES, NO LOGOS</p>
+          <h1 class="h1-hero" data-animate data-delay="1" style="margin-top: 0.5rem;">
+            Estos son los dueños. Estas son las métricas.
+          </h1>
+          <p class="subhead" data-animate data-delay="2" style="margin-top: 1.5rem;">
+            Nada de "aumentamos 1,258 % de SQLs para enterprise". Esto es con quién trabajamos: gente con un negocio que ver, una colonia y un contador.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar casos por vertical" style="margin-top: 2.5rem;">
+          {verticalFilters.map((f, i) => (
+            <button
+              class={`filter-pill ${i === 0 ? 'active' : ''}`}
+              data-filter={f.value}
+              role="tab"
+              aria-selected={i === 0 ? 'true' : 'false'}
+            >
+              {f.label}
+            </button>
+          ))}
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" style="margin-top: 2.5rem;">
+          {cases.map((c, i) => (
+            <article
+              class="card card-hover"
+              data-case={c.vertical}
+              data-animate
+              data-delay={String(Math.min(i + 1, 6))}
+              style="overflow: hidden;"
+            >
+              <div style="position: relative;">
+                <div class="card-photo card-photo-lg"><div class="card-photo-inner">{c.ownerInitials}</div></div>
+                <span class="badge-vertical" style="position: absolute; top: 0.75rem; left: 0.75rem;">{c.vertical.toUpperCase()}</span>
+              </div>
+              <div style="padding: 1.5rem;">
+                <h2 class="h3-card" style="font-size: 1.375rem;">{c.business}</h2>
+                <p style="font-size: 0.875rem; color: rgba(15,15,14,0.70); margin-top: 0.25rem;">
+                  {c.owner} · {c.location}
+                </p>
+                <p class="mono-lg metric-green" style="margin-top: 1rem;">{c.metric}</p>
+                <p style="font-size: 0.875rem; color: rgba(15,15,14,0.60); margin-top: 0.5rem;">{c.service}</p>
+                <a href={`/casos/${c.slug}`} class="btn-tertiary" style="margin-top: 1rem;">
+                  <span>Leer caso</span>
+                  <span class="arrow">→</span>
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div class="flex flex-col items-center text-center" style="margin-top: 4rem;">
+          <p class="mono-sm" style="color: rgba(15,15,14,0.60);" data-animate>
+            {cases.length} casos documentados · Negocios como el tuyo
+          </p>
+          <a href="/#servicios" class="btn-tertiary" data-animate data-delay="1" style="margin-top: 0.75rem;">
+            <span>Ver planes y empezar</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+  <FloatingWhatsApp />
+</Layout>

@@ -16,7 +16,7 @@ export function waLink(message: string): string {
 }
 
 export const navLinks = [
-  { label: 'Soluciones', href: '#servicios' },
+  { label: 'Soluciones', href: '#soluciones' },
   { label: 'Proceso', href: '#proceso' },
   { label: 'Portafolio', href: '#portafolio' },
   { label: 'FAQ', href: '#faq' },

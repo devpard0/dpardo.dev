@@ -24,7 +24,7 @@ import Icon from '../shared/Icon.astro';
           <div data-animate data-delay={String(i + 1)}>
             <p class="mono-phase">{phase.number}</p>
             <p class="font-medium text-base" style="color: var(--color-ink); margin-top: 0.5rem;">{phase.name}</p>
-            <p class="body-text" style="margin-top: 0.25rem;">{phase.description}</p>
+            <p class="body-text" style="margin-top: 0.25rem; text-align: justify;">{phase.description}</p>
           </div>
         ))}
       </div>
@@ -45,7 +45,7 @@ import Icon from '../shared/Icon.astro';
     </div>
 
     {/* 4C — Risk reversal */}
-    <div class="risk-reversal-box" data-animate style="margin-top: 4rem;">
+    <div class="risk-reversal-box" data-animate style="margin-top: 4rem; max-width: 42.5rem; margin-inline: auto;">
       <h3 class="h3-card" style="font-size: 1.5rem;">Lo que firma un equipo que confía en lo que entrega.</h3>
       <ul class="space-y-3" style="margin-top: 1.5rem;">
         {riskReversals.map(item => (
@@ -60,7 +60,7 @@ import Icon from '../shared/Icon.astro';
     {/* 4D — Modelos de engagement */}
     <div style="margin-top: 4rem;">
       <h3 class="h3-card" data-animate>No todo proyecto cabe en un paquete.</h3>
-      <p class="body-text" data-animate data-delay="1" style="margin-top: 0.5rem;">Estos son los otros modos de trabajar.</p>
+      <p class="body-text" data-animate data-delay="1" style="margin-top: 0.5rem;">Estos son los otros modos de trabajar con nosotros.</p>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" style="margin-top: 2rem;">
         {engagementModels.map((model, i) => (
           <div class="card card-hover p-6" data-animate data-delay={String(i + 1)}>
