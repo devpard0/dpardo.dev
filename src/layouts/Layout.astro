@@ -86,12 +86,22 @@ const faqPageJsonLd = {
   <script type="application/ld+json" set:html={JSON.stringify(organizationJsonLd)} />
   <script type="application/ld+json" set:html={JSON.stringify(localBusinessJsonLd)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqPageJsonLd)} />
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/cap-widget"
+    defer
+    data-cap-api-endpoint={import.meta.env.PUBLIC_CAP_API_ENDPOINT}
+  ></script>
 </head>
 <body>
   <slot />
 
   <script>
     import '../scripts/main.ts';
+  </script>
+
+  <script>
+    import '../scripts/tracking.ts';
   </script>
 </body>
 </html>
