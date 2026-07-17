@@ -1,9 +1,9 @@
 export const site = {
   name: 'dpardo.dev',
   url: 'https://dpardo.dev',
-  phone: '55 1234 5678',
+  phone: '33 2892 7847',
   phoneTel: '+525512345678',
-  whatsappNumber: '5215512345678',
+  whatsappNumber: '5213328927847',
   email: 'hola@dpardo.dev',
   city: 'Guadalajara, Jal',
   googleRating: '4.9',
