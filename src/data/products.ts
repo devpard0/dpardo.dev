@@ -15,10 +15,10 @@ export interface Plan {
 
 export const plans: Plan[] = [
   {
-    emoji: '🌱',
+    emoji: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20.7 3.3S19.3 3 17.2 3c-5.5 0-15.6 2.1-14 17.8c1.1.1 2.2.2 3.2.2C24.3 21 20.7 3.3 20.7 3.3M7 17S7 7 17 7c0 0-6 2-10 10"/></svg>',
     eyebrow: 'ETAPA 1',
     name: 'Primer Paso',
-    price: '$4,500 MXN',
+    price: '4,500 MXN',
     description: 'Ideal para quien apenas comienza.',
     highlights: [
       'Landing page a medida',
@@ -43,10 +43,10 @@ export const plans: Plan[] = [
     ctaWaMessage: 'Hola, me interesa el plan Primer Paso. ¿Me dan detalles?',
   },
   {
-    emoji: '🚪',
+    emoji: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M14.98 2.5A6 6 0 0 0 15 2V1h-1.75a6 6 0 0 0-5.761 4.32A5.99 5.99 0 0 0 2.75 3H1v1a6 6 0 0 0 6 6h.25v4.25a.75.75 0 0 0 1.5 0V8H9a6 6 0 0 0 5.98-5.5m-6.203 4a4.5 4.5 0 0 1 4.473-4h.223A4.5 4.5 0 0 1 9 6.5zm-6.027-2a4.5 4.5 0 0 1 4.473 4H7a4.5 4.5 0 0 1-4.473-4z" clip-rule="evenodd"/></svg>',
     eyebrow: 'ETAPA 2',
     name: 'Presencia',
-    price: '$8,900 MXN',
+    price: '8,900 MXN',
     description: 'Para negocios que ya tienen clientes y quieren verse profesionales.',
     highlights: [
       'Hasta 6 páginas',
@@ -69,10 +69,10 @@ export const plans: Plan[] = [
     ctaWaMessage: 'Hola, me interesa el plan Presencia. ¿Me dan detalles?',
   },
   {
-    emoji: '🚀',
+    emoji: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M5 22v-2h6v-4H9q-2.075 0-3.537-1.463T4 11q0-1.5.825-2.762T7.05 6.4q.225-1.875 1.638-3.137T12 2t3.313 1.263T16.95 6.4q1.4.575 2.225 1.838T20 11q0 2.075-1.463 3.538T15 16h-2v4h6v2z"/></svg>',
     eyebrow: 'ETAPA 3',
     name: 'Impulso',
-    price: '$14,900 MXN',
+    price: '14,900 MXN',
     description: 'Para negocios que quieren que su sitio también trabaje.',
     highlights: [
       'Reservaciones en línea',
@@ -93,16 +93,16 @@ export const plans: Plan[] = [
     ctaWaMessage: 'Hola, me interesa el plan Impulso. ¿Me dan detalles?',
   },
   {
-    emoji: '🛠',
+    emoji: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 21h4L20 8a1.5 1.5 0 0 0-4-4L3 17zM14.5 5.5l4 4"/><path d="M12 8L7 3L3 7l5 5M7 8L5.5 9.5M16 12l5 5l-4 4l-5-5m4 1l-1.5 1.5"/></g></svg>',
     eyebrow: 'A MEDIDA',
     name: 'Sin Límites',
     price: 'Cotización',
     description: 'Para proyectos que ya no caben en un plan.',
     highlights: [
-      'Sistemas y dashboards',
-      'APIs y automatizaciones',
-      'Inventarios',
-      'Plataformas a medida',
+      'Solución 100% a tu medida',
+      'Escalable desde el día 1',
+      'Tecnología moderna y eficiente',
+      'Tú pones el límite',
     ],
     para: [
       'Sistemas',

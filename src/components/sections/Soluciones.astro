@@ -30,6 +30,7 @@ import Icon from '../shared/Icon.astro';
                         box-shadow 200ms cubic-bezier(0.22,1,0.36,1);
           `}
         >
+          <span set:html={p.emoji} style="display: block; width: 24px; height: 24px; margin-bottom: 0.75rem; color: #5A7A5A;" />
           <span class="eyebrow" style="color: var(--color-accent);">{p.eyebrow}</span>
           {p.isCustom ? (
             <h3 class="h3-card" style="margin-top: 0.25rem; font-size: 1.5rem;">{p.name}</h3>
@@ -39,7 +40,7 @@ import Icon from '../shared/Icon.astro';
 
           <div style="margin-top: 0.75rem;">
             <span class="mono-xl" style="font-size: clamp(1.5rem, 1rem + 1.5vw, 2rem); color: var(--color-ink);">
-              {p.price}
+              {p.isCustom ? p.price : <><span class="price-currency">$</span>{p.price}</>}
             </span>
             {!p.isCustom && (
               <span class="mono-sm" style="display: block; margin-top: 0.125rem; color: rgba(15,15,14,0.50);">

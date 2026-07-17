@@ -173,7 +173,10 @@ img {
   font-size: clamp(2rem, 1rem + 2.5vw, 3rem);
   line-height: 1.1;
   letter-spacing: 0;
-  font-variant-numeric: tabular-nums;
+}
+
+.price-currency {
+  font-size: 0.65em;
 }
 .mono-phase {
   font-family: var(--font-mono);
