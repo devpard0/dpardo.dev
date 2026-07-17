@@ -92,6 +92,12 @@ const faqPageJsonLd = {
     defer
     data-cap-api-endpoint={import.meta.env.PUBLIC_CAP_API_ENDPOINT}
   ></script>
+
+  <script
+    src={import.meta.env.PUBLIC_UMAMI_SRC}
+    defer
+    data-website-id={import.meta.env.PUBLIC_UMAMI_WEBSITE_ID}
+  ></script>
 </head>
 <body>
   <slot />
