@@ -1,0 +1,36 @@
+<div id="cookie-notice" class="cookie-notice" role="status" aria-live="polite">
+  <p class="cookie-notice-text">
+    Usamos cookies para fines analíticos y de seguridad.
+    Al navegar, aceptas su uso.
+    <a href="/privacidad" class="cookie-notice-link">Más info</a>.
+  </p>
+  <button id="cookie-close" class="cookie-notice-close" aria-label="Cerrar">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+      <path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+    </svg>
+  </button>
+</div>
+
+<script>
+  (function () {
+    const KEY = 'dpardo-cookie-notice';
+    if (localStorage.getItem(KEY)) return;
+
+    const notice = document.getElementById('cookie-notice');
+    const closeBtn = document.getElementById('cookie-close');
+    if (!notice || !closeBtn) return;
+
+    requestAnimationFrame(function () {
+      notice.classList.add('visible');
+    });
+
+    function dismiss() {
+      notice.classList.remove('visible');
+      localStorage.setItem(KEY, '1');
+    }
+
+    closeBtn.addEventListener('click', dismiss);
+
+    setTimeout(dismiss, 6000);
+  })();
+</script>

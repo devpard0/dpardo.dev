@@ -21,10 +21,6 @@ export const faqBlocks: FAQBlock[] = [
         answer: 'Sí. Todos los precios publicados son finales con IVA incluido. Lo que ves es lo que pagas.',
       },
       {
-        question: '¿Qué pasa si no entregan en el plazo?',
-        answer: 'Te devolvemos el 20 % del valor del proyecto. Está en el contrato, no es una promesa de marketing. El plazo se cuenta desde el kickoff, no desde el primer contacto.',
-      },
-      {
         question: '¿Por qué publican precios si otras agencias no?',
         answer: 'Porque tu tiempo vale. Saber si puedes pagar antes de hablar con un vendedor es respeto. Las agencias que esconden precios lo hacen para subirte el ticket en la llamada. Nosotros no.',
       },

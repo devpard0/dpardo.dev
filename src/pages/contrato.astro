@@ -1,0 +1,142 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/shared/Header.astro';
+import Footer from '../components/shared/Footer.astro';
+import FloatingWhatsApp from '../components/shared/FloatingWhatsApp.astro';
+---
+
+<Layout title="Contrato Tipo | dpardo.dev" description="Contrato tipo de prestación de servicios de dpardo.dev">
+  <Header />
+  <main class="container-content section">
+    <article class="legal-page">
+      <h1 class="h2-section" style="margin-bottom: 2rem;">Contrato de Prestación de Servicios</h1>
+      <p class="body-text" style="margin-bottom: 2rem; color: rgba(15,15,14,0.50);">
+        <em>Última actualización: Julio 2026</em>
+      </p>
+      <p class="body-text" style="margin-bottom: 2.5rem; color: rgba(15,15,14,0.50); border-left: 2px solid rgba(15,15,14,0.12); padding-left: 1rem;">
+        Este documento es informativo y describe las condiciones generales bajo las cuales dpardo.dev presta sus servicios. La versión firmada por ambas partes es la que define los términos específicos de cada proyecto.
+      </p>
+
+      <!-- CLÁUSULA 1 -->
+      <section class="legal-section">
+        <h2 class="h3-card">1. Partes del contrato</h2>
+        <p class="body-text"><strong>Prestador del servicio:</strong> dpardo.dev, representado por Daniel Pardo, con domicilio en Guadalajara, Jal., México. Correo electrónico: hola@dpardo.dev. WhatsApp: 33 2892 7847.</p>
+        <p class="body-text" style="margin-top: 0.75rem;"><strong>Cliente:</strong> [Nombre del cliente o razón social], en lo sucesivo referido como "el Cliente".</p>
+        <p class="body-text" style="margin-top: 0.75rem;">Ambas partes se reconocen mutuamente la capacidad legal suficiente para celebrar el presente contrato.</p>
+      </section>
+
+      <!-- CLÁUSULA 2 -->
+      <section class="legal-section">
+        <h2 class="h3-card">2. Objeto del contrato</h2>
+        <p class="body-text">El Prestador se obliga a realizar el diseño, desarrollo e implementación de un sitio web para el Cliente, de acuerdo con las especificaciones técnicas y funcionales definidas y acordadas por ambas partes durante la fase de descubrimiento (Sprint 1 del Método Tracción) y documentadas en la propuesta económica y el alcance del proyecto.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">El alcance específico del proyecto, incluyendo número de páginas, funcionalidades, integraciones y entregables, se describe en el Anexo A (Propuesta Técnica y Económica) que forma parte integral de este contrato.</p>
+      </section>
+
+      <!-- CLÁUSULA 3 -->
+      <section class="legal-section">
+        <h2 class="h3-card">3. Metodología de trabajo</h2>
+        <p class="body-text">El proyecto se ejecutará bajo el Método Tracción, que consiste en sprints semanales con entregas tangibles al final de cada semana:</p>
+        <ul class="space-y-2" style="margin-top: 0.75rem; padding-left: 1.25rem;">
+          <li class="body-text"><strong>Sprint 1 — Descubrir:</strong> Entrevistas, análisis, wireframe y propuesta. Sin costo para el Cliente.</li>
+          <li class="body-text"><strong>Sprint 2 — Diseñar:</strong> Diseño visual en Figma. El Cliente debe aprobar para continuar.</li>
+          <li class="body-text"><strong>Sprint 3 — Construir:</strong> Desarrollo del sitio en entorno de prueba. El Cliente recibe avance cada viernes.</li>
+          <li class="body-text"><strong>Sprint 4 — Escalar:</strong> Lanzamiento, capacitación y entrega de documentación.</li>
+        </ul>
+        <p class="body-text" style="margin-top: 0.75rem;">El avance a cada sprint depende de la aprobación explícita del Cliente. Sin aprobación, el cronograma se ajusta sin penalización para ninguna de las partes.</p>
+      </section>
+
+      <!-- CLÁUSULA 4 -->
+      <section class="legal-section">
+        <h2 class="h3-card">4. Plazos y entregas</h2>
+        <p class="body-text">El plazo estimado de entrega del proyecto es de 4 semanas contadas a partir del kickoff (inicio del Sprint 1), sujeto a la pronta recepción de insumos y aprobaciones por parte del Cliente.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">El cronograma detallado se define durante el Sprint 1 y se entrega al Cliente por escrito. Cualquier retraso causado por el Cliente (falta de información, aprobaciones tardías, cambios de alcance) extiende el plazo de manera proporcional y automática.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">Las entregas se realizan de forma progresiva: wireframe (S1), diseño visual (S2), sitio funcional en entorno de pruebas (S3) y sitio en producción (S4).</p>
+      </section>
+
+      <!-- CLÁUSULA 5 -->
+      <section class="legal-section">
+        <h2 class="h3-card">5. Monto y forma de pago</h2>
+        <p class="body-text">El costo total del proyecto es fijo y se expresa en pesos mexicanos (MXN) con IVA incluido. El monto se especifica en la propuesta económica entregada al Cliente.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">El pago se realiza de la siguiente manera:</p>
+        <ul class="space-y-2" style="margin-top: 0.75rem; padding-left: 1.25rem;">
+          <li class="body-text"><strong>30 %</strong> al inicio del proyecto (kickoff).</li>
+          <li class="body-text"><strong>40 %</strong> al aprobar el diseño visual (fin del Sprint 2).</li>
+          <li class="body-text"><strong>30 %</strong> al lanzamiento del sitio en producción (fin del Sprint 4).</li>
+        </ul>
+        <p class="body-text" style="margin-top: 0.75rem;">Métodos de pago aceptados: transferencia SPEI, depósito bancario, tarjeta de crédito (3, 6 o 12 MSI sin recargo) y tarjeta de débito. El Prestador emite factura con CFDI por cada pago recibido.</p>
+      </section>
+
+      <!-- CLÁUSULA 6 -->
+      <section class="legal-section">
+        <h2 class="h3-card">6. Propiedad intelectual</h2>
+        <p class="body-text">Una vez realizado el pago total del proyecto, el Cliente adquiere la propiedad plena del código fuente del sitio web desarrollado, incluyendo archivos, imágenes, textos, diseños y cualquier otro activo digital creado específicamente para el proyecto.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">El Prestador se reserva el derecho de exhibir el sitio web en su portafolio profesional y redes sociales, a menos que el Cliente solicite expresamente lo contrario por escrito.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">Herramientas de terceros (frameworks, librerías, tipografías, APIs) utilizadas en el proyecto mantienen sus licencias originales y no son objeto de cesión. El Prestador garantiza que dichas herramientas son compatibles con el uso comercial que el Cliente dará al sitio.</p>
+      </section>
+
+      <!-- CLÁUSULA 7 -->
+      <section class="legal-section">
+        <h2 class="h3-card">7. Garantías del servicio</h2>
+        <p class="body-text">El Prestador ofrece las siguientes garantías:</p>
+        <ul class="space-y-2" style="margin-top: 0.75rem; padding-left: 1.25rem;">
+          <li class="body-text"><strong>Primera semana sin costo:</strong> el Sprint 1 (Descubrimiento) no tiene costo para el Cliente. Si el Cliente decide no continuar, no paga nada y se queda con el wireframe y la propuesta entregados.</li>
+          <li class="body-text"><strong>Contrato mensual:</strong> cualquier servicio de mantenimiento posterior se ofrece mes a mes, sin anualidades ni permanencia obligatoria.</li>
+          <li class="body-text"><strong>Entrega de código:</strong> el código fuente se entrega al Cliente en un repositorio a su nombre, sin restricciones técnicas ni legales para su uso posterior.</li>
+        </ul>
+      </section>
+
+      <!-- CLÁUSULA 8 -->
+      <section class="legal-section">
+        <h2 class="h3-card">8. Obligaciones de las partes</h2>
+        <p class="body-text"><strong>Obligaciones del Prestador:</strong></p>
+        <ul class="space-y-1" style="margin-top: 0.5rem; padding-left: 1.25rem;">
+          <li class="body-text">Ejecutar el proyecto conforme al alcance y cronograma acordados.</li>
+          <li class="body-text">Responder a las comunicaciones del Cliente por WhatsApp en un plazo máximo de 15 minutos en días hábiles (lunes a viernes, 9:00 a 19:00 h).</li>
+          <li class="body-text">Mantener la confidencialidad de la información del Cliente.</li>
+          <li class="body-text">Entregar el código fuente y la documentación al finalizar el proyecto.</li>
+        </ul>
+        <p class="body-text" style="margin-top: 0.75rem;"><strong>Obligaciones del Cliente:</strong></p>
+        <ul class="space-y-1" style="margin-top: 0.5rem; padding-left: 1.25rem;">
+          <li class="body-text">Proporcionar la información, imágenes, textos y recursos necesarios para el desarrollo del proyecto en tiempo y forma.</li>
+          <li class="body-text">Revisar y aprobar los entregables de cada sprint en un plazo máximo de 48 horas.</li>
+          <li class="body-text">Realizar los pagos en las fechas acordadas.</li>
+          <li class="body-text">Notificar cualquier cambio en los datos de contacto o facturación.</li>
+        </ul>
+      </section>
+
+      <!-- CLÁUSULA 9 -->
+      <section class="legal-section">
+        <h2 class="h3-card">9. Confidencialidad</h2>
+        <p class="body-text">El Prestador se compromete a no divulgar ni utilizar para fines distintos a los de este contrato cualquier información del Cliente a la que tenga acceso durante la ejecución del proyecto, incluyendo pero no limitado a: datos de clientes, estrategias de negocio, procesos internos, información financiera y credenciales de acceso.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">Esta obligación de confidencialidad subsiste aún después de terminado el presente contrato.</p>
+      </section>
+
+      <!-- CLÁUSULA 10 -->
+      <section class="legal-section">
+        <h2 class="h3-card">10. Cancelación y terminación anticipada</h2>
+        <p class="body-text">Cualquiera de las partes puede dar por terminado el contrato de manera anticipada mediante notificación por escrito con al menos 7 días naturales de antelación.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">En caso de cancelación por parte del Cliente, se cobrará únicamente el trabajo efectivamente realizado hasta la fecha de notificación, calculado con base en el avance del proyecto. Si el Cliente ya pagó montos que exceden el trabajo realizado, el Prestador reembolsará la diferencia en un plazo no mayor a 15 días hábiles.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">En caso de cancelación por parte del Prestador, se reembolsará al Cliente la totalidad de los montos no ejecutados.</p>
+      </section>
+
+      <!-- CLÁUSULA 11 -->
+      <section class="legal-section">
+        <h2 class="h3-card">11. Soporte post-lanzamiento</h2>
+        <p class="body-text">El Prestador ofrece 15 días naturales de soporte de cortesía posterior al lanzamiento, durante los cuales corregirá sin costo adicional cualquier bug, error de funcionalidad o discrepancia con el diseño aprobado.</p>
+        <p class="body-text" style="margin-top: 0.75rem;">Una vez concluido este periodo, el Cliente puede contratar el plan de mantenimiento mensual (hosting, seguridad, respaldos, 2 horas de cambios y soporte por WhatsApp) o solicitar cambios adicionales bajo cotización por separado. El plan de mantenimiento es mes a mes y cancelable en cualquier momento.</p>
+      </section>
+
+      <!-- CLÁUSULA 12 -->
+      <section class="legal-section">
+        <h2 class="h3-card">12. Legislación aplicable y jurisdicción</h2>
+        <p class="body-text">Este contrato se rige por las leyes vigentes de los Estados Unidos Mexicanos. Para cualquier controversia derivada del mismo, las partes se someten a la jurisdicción de los tribunales competentes de la ciudad de Guadalajara, Jalisco, renunciando a cualquier otro fuero que pudiera corresponderles.</p>
+      </section>
+
+      <p class="body-text" style="margin-top: 3rem; color: rgba(15,15,14,0.50); border-top: 1px solid rgba(15,15,14,0.10); padding-top: 1.5rem;">
+        Este documento es informativo. Los términos específicos de cada proyecto (alcance, monto, plazo) se definen en la propuesta económica y el intercambio de comunicaciones entre las partes. Al contratar los servicios de dpardo.dev, el Cliente acepta las condiciones generales aquí descritas.
+      </p>
+    </article>
+  </main>
+  <Footer />
+  <FloatingWhatsApp />
+</Layout>

@@ -45,7 +45,6 @@ export const riskReversals: string[] = [
   'Primera semana sin costo. Si no avanzamos al sprint 2, no pagas nada.',
   'Contrato mes a mes para mantenimiento. Sin anualidades.',
   'Te entregamos el código al final. Sin amarrarte a nosotros.',
-  'Si no entregamos en el plazo pactado, te devolvemos el 20 % del proyecto.',
 ];
 
 export interface EngagementModel {

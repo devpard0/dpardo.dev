@@ -1,0 +1,286 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/shared/Header.astro';
+import Footer from '../components/shared/Footer.astro';
+import FloatingWhatsApp from '../components/shared/FloatingWhatsApp.astro';
+import Icon from '../components/shared/Icon.astro';
+import { phaseDetails, metodoPrinciples, metodoFAQ } from '../data/metodo.ts';
+import { comparisonRows, engagementModels, riskReversals } from '../data/process.ts';
+import { site, waLink } from '../data/site.ts';
+---
+
+<Layout
+  title="Método Tracción — Metodología dpardo.dev"
+  description="Conoce el Método Tracción: 4 sprints, 4 semanas, cero caja negra. La forma en que construimos sitios web para PyMEs mexicanas."
+>
+  <Header />
+  <main>
+    <!-- Hero -->
+    <section class="section-hero" aria-label="Introducción al Método Tracción">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>METODOLOGÍA</p>
+        <h1 class="h1-hero text-narrow" data-animate data-delay="1" style="margin-top: 0.75rem;">
+          Método <span style="color: var(--color-accent);">Tracción</span>
+        </h1>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1.25rem;">
+          Cuatro sprints de una semana. Cada uno con algo tangible en tus manos.
+          Cada uno con tu aprobación antes de avanzar.
+          No es Agile, no es Scrum, no es Waterfall.
+          Es lo que funciona con dueños de negocio que no tienen tiempo que perder.
+        </p>
+        <div class="mono-bar" data-animate data-delay="3" style="margin-top: 2.5rem;">
+          <span>Sin costo hasta el sprint 2</span>
+          <span class="mono-bar-sep">·</span>
+          <span>Precio fijo desde el día 1</span>
+          <span class="mono-bar-sep">·</span>
+          <span>Código tuyo siempre</span>
+          <span class="mono-bar-sep">·</span>
+          <span>4 semanas de inicio a fin</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- El problema que resuelve -->
+    <section class="section" aria-label="El problema" style="padding-block: 0;">
+      <div class="container-content">
+        <div class="risk-reversal-box" data-animate>
+          <p class="eyebrow" style="color: var(--color-ink);">POR QUÉ EXISTE ESTE MÉTODO</p>
+          <h2 class="h3-card" style="font-size: 1.5rem; margin-top: 0.5rem;">
+            Las agencias tradicionales te venden humo. Nosotros vendemos resultados medibles.
+          </h2>
+          <p class="body-text" style="margin-top: 1rem;">
+            El problema no es encontrar quien haga una página web. El problema es encontrar quien
+            entienda tu negocio, entregue a tiempo, no desaparezca y te dé herramientas para crecer.
+            El Método Tracción nació de ver a decenas de PyMEs mexicanas perder tiempo y dinero con
+            agencias que prometen mucho y entregan poco.
+          </p>
+          <p class="body-text" style="margin-top: 0.75rem;">
+            Diseñamos un proceso que elimina la incertidumbre: precio fijo, plazo fijo,
+            entregas semanales y código que te pertenece. No es magia, es disciplina de proceso.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Las 4 fases en detalle -->
+    <section class="section" aria-label="Las 4 fases del método">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>EL MÉTODO PASO A PASO</p>
+        <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Cuatro sprints. Cuatro semanas. Cero caja negra.
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          Cada fase está diseñada para que tú mantengas el control sin tener que saber de tecnología.
+          Avanzas solo cuando apruebas. Así de simple.
+        </p>
+
+        <div style="margin-top: 3rem;">
+          {phaseDetails.map((phase, i) => (
+            <div
+              class="card"
+              data-animate
+              data-delay={String(Math.min(i + 1, 6))}
+              style={i < phaseDetails.length - 1 ? 'margin-bottom: 2rem; padding: 2rem;' : 'padding: 2rem;'}
+            >
+              <div class="flex items-center gap-3" style="margin-bottom: 1.25rem;">
+                <span class="mono-lg" style="color: var(--color-accent);">{phase.number}</span>
+                <h3 class="h3-card" style="margin: 0;">{phase.name}</h3>
+              </div>
+
+              <p class="body-lg" style="font-weight: 500; color: var(--color-ink);">{phase.tagline}</p>
+
+              <div style="margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                <div>
+                  <p class="mono-sm" style="color: var(--color-accent); margin-bottom: 0.5rem;">POR QUÉ</p>
+                  <p class="body-text">{phase.why}</p>
+                </div>
+                <div>
+                  <p class="mono-sm" style="color: var(--color-accent); margin-bottom: 0.5rem;">QUÉ SE HACE</p>
+                  <p class="body-text">{phase.what}</p>
+                </div>
+              </div>
+
+              <div style="margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                <div>
+                  <p class="mono-sm" style="color: var(--color-accent); margin-bottom: 0.75rem;">ENTREGABLES</p>
+                  <ul class="space-y-2">
+                    {phase.deliverables.map(d => (
+                      <li class="flex items-start gap-2">
+                        <Icon name="check" size={14} style="color: var(--color-accent); flex-shrink: 0; margin-top: 3px;" />
+                        <span class="body-text" style="font-size: 0.9375rem;">{d}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <p class="mono-sm" style="color: var(--color-accent); margin-bottom: 0.75rem;">COMPROMISO DEL CLIENTE</p>
+                  <div class="flex items-start gap-2">
+                    <Icon name="chat-bubble" size={16} style="color: var(--color-accent); flex-shrink: 0; margin-top: 2px;" />
+                    <span class="body-text" style="font-size: 0.9375rem;">{phase.clientCommitment}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Principios del método -->
+    <section class="section" aria-label="Principios" style="background-color: rgba(107, 29, 46, 0.03);">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>NUESTROS PRINCIPIOS</p>
+        <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Cómo está construido para protegerte.
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          No son eslóganes de marketing. Son las reglas del juego escritas
+          en nuestro contrato. Cada una existe porque aprendimos de la experiencia.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6" style="margin-top: 3rem;">
+          {metodoPrinciples.map((p, i) => (
+            <div class="card card-hover p-6" data-animate data-delay={String(i === 0 ? 1 : i + 1)}>
+              <Icon name="shield-pulse" size={24} style="color: var(--color-accent);" />
+              <h3 class="h3-card" style="font-size: 1.25rem; margin-top: 1rem;">{p.title}</h3>
+              <p class="body-text" style="margin-top: 0.5rem;">{p.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Risk reversal / Garantías -->
+    <section class="section" aria-label="Garantías">
+      <div class="container-content">
+        <div class="risk-reversal-box" data-animate style="max-width: 48rem; margin-inline: auto;">
+          <h2 class="h3-card" style="font-size: 1.5rem;">
+            Lo que firma un equipo que confía en lo que entrega.
+          </h2>
+          <ul class="space-y-3" style="margin-top: 1.5rem;">
+            {riskReversals.map(item => (
+              <li class="flex items-start gap-3">
+                <Icon name="check" size={16} style="color: var(--color-accent); flex-shrink: 0; margin-top: 3px;" />
+                <span class="body-text" style="color: var(--color-ink);">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparativa -->
+    <section class="section" aria-label="Comparativa">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>POR QUÉ NO SOMOS LA AGENCIA TÍPICA</p>
+        <h2 class="h2-section text-narrow" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Lo que te han hecho otras agencias (y lo que hacemos distinto).
+        </h2>
+
+        <div data-animate data-delay="3" style="margin-top: 3rem; border: 1px solid rgba(15,15,14,0.10); border-radius: 12px; overflow: hidden;">
+          <div class="comparison-header">
+            <div class="comparison-header-cell" style="color: rgba(15,15,14,0.50);">AGENCIA TÍPICA</div>
+            <div class="comparison-header-cell" style="color: var(--color-accent); background-color: rgba(107,29,46,0.04);">MÉTODO TRACCIÓN</div>
+          </div>
+          {comparisonRows.map((row, i) => (
+            <div class="comparison-row" style={i === comparisonRows.length - 1 ? 'border-bottom: none;' : ''}>
+              <div class="comparison-cell comparison-cell-typical">
+                <Icon name="cross" size={16} />
+                <span>{row.typical}</span>
+              </div>
+              <div class="comparison-cell comparison-cell-us">
+                <Icon name="check" size={16} />
+                <span>{row.us}</span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Modelos de engagement -->
+    <section class="section" aria-label="Modelos de trabajo" style="background-color: rgba(107, 29, 46, 0.03);">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>FLEXIBILIDAD</p>
+        <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          No todo proyecto cabe en un solo molde.
+        </h2>
+        <p class="subhead text-narrow" data-animate data-delay="2" style="margin-top: 1rem;">
+          El Método Tracción es nuestro estándar, pero cada negocio es distinto.
+          Estos son los otros modos de trabajar con nosotros.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" style="margin-top: 2rem;">
+          {engagementModels.map((model, i) => (
+            <div class="card card-hover p-6" data-animate data-delay={String(Math.min(i + 1, 6))}>
+              <p class="h3-card" style="font-size: 1.25rem;">{model.name}</p>
+              <p class="body-text" style="margin-top: 0.5rem;">{model.description}</p>
+              <p class="mono-sm" style="color: var(--color-accent); margin-top: 0.75rem;">{model.bestFor}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ específico del método -->
+    <section class="section" aria-label="Preguntas frecuentes">
+      <div class="container-content">
+        <p class="eyebrow" data-animate>DUDAS FRECUENTES</p>
+        <h2 class="h2-section" data-animate data-delay="1" style="margin-top: 0.5rem;">
+          Lo que todo dueño de negocio pregunta antes de arrancar.
+        </h2>
+
+        <div class="text-narrow" style="margin-inline: auto; margin-top: 3rem;">
+          {metodoFAQ.map((item, i) => {
+            const id = `metodo-faq-${i}`;
+            return (
+              <div class="accordion-item" data-animate data-delay={String(Math.min(i + 1, 6))}>
+                <button class="accordion-trigger" aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={id}>
+                  <span>{item.question}</span>
+                  <svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                    <line x1="8" y1="3" x2="8" y2="13" />
+                    <line x1="3" y1="8" x2="13" y2="8" />
+                  </svg>
+                </button>
+                <div class="accordion-content" id={id} role="region" style={i === 0 ? 'max-height: 300px;' : ''}>
+                  <div class="accordion-content-inner">{item.answer}</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-cta" aria-label="Llamado a la acción">
+      <div class="container-content text-center">
+        <p class="eyebrow" style="color: var(--color-accent-bright);" data-animate>¿LISTO PARA ARRANCAR?</p>
+        <h2 class="h2-section" data-animate data-delay="1" style="color: var(--color-on-dark); margin-top: 0.5rem;">
+          La primera semana no cuesta nada.
+        </h2>
+        <p class="body-lg text-narrow" data-animate data-delay="2" style="color: rgba(250,250,247,0.70); margin-inline: auto; margin-top: 1rem;">
+          Agendamos una llamada de 15 minutos para conocer tu negocio.
+          Si hay match, arrancamos el sprint de descubrimiento sin costo.
+          Si no, te quedas con el wireframe y la propuesta.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-animate data-delay="3" style="margin-top: 2.5rem;">
+          <a
+            href={waLink('Hola, quiero agendar una llamada de 15 min para conocer el Método Tracción.')}
+            target="_blank"
+            rel="noopener"
+            class="btn-whatsapp"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            <span>Quiero mi llamada sin costo</span>
+          </a>
+          <a href="/contrato" class="btn-on-dark btn-secondary" style="text-decoration: none;">
+            Ver contrato tipo
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+  <FloatingWhatsApp />
+</Layout>
